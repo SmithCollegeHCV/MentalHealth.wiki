@@ -1,27 +1,69 @@
-Week 1 (05/16/2016 – 05/20/2016) 
+05/26/2016
+Goal for the day:
+-       Fill in Isha on DSM-V categories
+-       Re-categorize using new DSM-V
 
-05/16/2016
-Goal for the Day: 
--	Finish CITI Quiz  
--	Read
-o	Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
-o	A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
-o	Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
--	Start learning R programming
+End of the day:
+-       Finished categorizing with new DSM-V definitions with Isha
+-       Filled in Isha, except for github 
+-       Orange highlighted areas needed for clarification or of confusion 
+-       Wrote list of generic orange highlighted material needed for clarification in a new sheet "clarification"
 
+> Hi Ji Won - really excellent work last week. You made some very impressive progress on categorizing the diagnostic criteria; I know that data curation can be a bit painful, but you've set us up to be able to make some really interesting discoveries about the mechanics of this document. This week, we'll start doing some initial data mining on the primary symptoms you've classified so far to see what we can learn. We'll also plan out how we're going to tackle the AND/OR operators that exist in some of the more complex criteria. Keep up the great work!
+
+
+05/25/2016
+Goal for the day: 
+-       Finish categorizing codes from tables 
+-       Clarify certain categories with Morganne 
+-       Start learning github
+
+End of the day: 
+-       Finished categorizing codes from tables 
+-       Clarified & defined DSM-V categories with Morganne 
+-       Started learning/set-up github 
+
+05/24/2016
+Goal for the day: 
+-       Start categorizing DSM-V excel sheet 
+
+End of the day:
+-       Almost finished preliminary categorization of DSM-V
+-       Manual insertion of codes from tables
+
+05/23/2016 
+Goal for the day:
+-	Resolve issue with the DSM-V tables and codes 
 
 End of Day: 
-CITI quiz completed. Readings completed. Started on R programming using datacamp, coursera, and http://cyclismo.org/tutorial/R/. 
+-       De-bugged DSM-V & export to .txt file 
 
+Week 2 (05/23/2016 – 05/30/2016) 
 
-05/17/2016 
-Goal for the Day: 
--	Start learning Web Scraping with python. Used Beautiful Soup. Beautiful Soup documentation: https://www.crummy.com/software/BeautifulSoup/bs4/doc/ .
--	For Practice: Web scraped table of nobel laureates from https://en.wikipedia.org/wiki/List_of_Nobel_laureates into Year, Name, and url link. 
+05/20/2016
+Goal for the day:
+-	Work on DSM-V 
+o	Make python program more concise/more general
+o	Create functions 
+o	Try to figure out what to do with the table 
 
-End of Day: 
-Started learning Web Scraping with Python. Referenced Web Scraping with Python: Collecting Data from the Modern Web by Ryan Mitchell. Will focus on Web Scraping before R programming. 
+End of day:
+-	DSM-V program
+o	Generalized; concise
+o	Works for most chapters 
+o	Tables must be specified 
 
+05/19/2016
+Goal for the day: 
+-	Look into Part II Web Scraping with Python – particularly cleaning data 
+-	Work on DSM-V 
+o	 clean-up “Schizophrenia Spectrum and Other Psychotic Disorders”
+o	see if it’s applicable to other chapters 
+
+End of day:
+-	Worked on DSM-V  
+o	Tried applying it to other DSM chapters --- generally works, but not really 
+o	Encountered problems with codes in tables 
 
 05/18/2016
 Goal for the day: 
@@ -57,73 +99,33 @@ o	Reminders:
 •	must go through a loop of findAll object 
 ♣	Requests>urlopenlib
 
-
-
-05/19/2016
-Goal for the day: 
--	Look into Part II Web Scraping with Python – particularly cleaning data 
--	Work on DSM-V 
-o	 clean-up “Schizophrenia Spectrum and Other Psychotic Disorders”
-o	see if it’s applicable to other chapters 
-
-End of day:
--	Worked on DSM-V  
-o	Tried applying it to other DSM chapters --- generally works, but not really 
-o	Encountered problems with codes in tables 
-
-
-05/20/2016
-Goal for the day:
--	Work on DSM-V 
-o	Make python program more concise/more general
-o	Create functions 
-o	Try to figure out what to do with the table 
-
-End of day:
--	DSM-V program
-o	Generalized; concise
-o	Works for most chapters 
-o	Tables must be specified 
-
-
-Week 2 (05/23/2016 – 05/30/2016) 
-
-05/23/2016 
-Goal for the day:
--	Resolve issue with the DSM-V tables and codes 
+05/17/2016 
+Goal for the Day: 
+-	Start learning Web Scraping with python. Used Beautiful Soup. Beautiful Soup documentation: https://www.crummy.com/software/BeautifulSoup/bs4/doc/ .
+-	For Practice: Web scraped table of nobel laureates from https://en.wikipedia.org/wiki/List_of_Nobel_laureates into Year, Name, and url link. 
 
 End of Day: 
--       De-bugged DSM-V & export to .txt file 
-
-05/24/2016
-Goal for the day: 
--       Start categorizing DSM-V excel sheet 
-
-End of the day:
--       Almost finished preliminary categorization of DSM-V
--       Manual insertion of codes from tables
-
-05/25/2016
-Goal for the day: 
--       Finish categorizing codes from tables 
--       Clarify certain categories with Morganne 
--       Start learning github
-
-End of the day: 
--       Finished categorizing codes from tables 
--       Clarified & defined DSM-V categories with Morganne 
--       Started learning/set-up github 
+Started learning Web Scraping with Python. Referenced Web Scraping with Python: Collecting Data from the Modern Web by Ryan Mitchell. Will focus on Web Scraping before R programming. 
 
 
-05/26/2016
-Goal for the day:
--       Fill in Isha on DSM-V categories
--       Re-categorize using new DSM-V
+05/16/2016
+Goal for the Day: 
+-	Finish CITI Quiz  
+-	Read
+o	Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
+o	A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
+o	Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
+-	Start learning R programming
 
-End of the day:
--       Finished categorizing with new DSM-V definitions with Isha
--       Filled in Isha, except for github 
--       Orange highlighted areas needed for clarification or of confusion 
--       Wrote list of generic orange highlighted material needed for clarification in a new sheet "clarification"
 
-> Hi Ji Won - really excellent work last week. You made some very impressive progress on categorizing the diagnostic criteria; I know that data curation can be a bit painful, but you've set us up to be able to make some really interesting discoveries about the mechanics of this document. This week, we'll start doing some initial data mining on the primary symptoms you've classified so far to see what we can learn. We'll also plan out how we're going to tackle the AND/OR operators that exist in some of the more complex criteria. Keep up the great work!
+End of Day: 
+CITI quiz completed. Readings completed. Started on R programming using datacamp, coursera, and http://cyclismo.org/tutorial/R/. 
+
+
+
+
+Week 1 (05/16/2016 – 05/20/2016) 
+
+
+
+
