@@ -38,8 +38,9 @@ Goal for the day:
 End of Day: 
 * De-bugged DSM-V & export to .txt file 
 
+***
 Week 2 (05/23/2016 – 05/30/2016) 
-
+***
 05/20/2016
 Goal for the day:
 * Work on DSM-V 
@@ -117,15 +118,12 @@ o	A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridg
 o	Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
 * Start learning R programming
 
-
 End of Day: 
 CITI quiz completed. Readings completed. Started on R programming using datacamp, coursera, and http://cyclismo.org/tutorial/R/. 
 
-
-
-
+***
 Week 1 (05/16/2016 – 05/20/2016) 
-
+***
 
 
 
