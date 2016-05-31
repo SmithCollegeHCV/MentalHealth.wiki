@@ -1,5 +1,5 @@
 ***
-05/31/2016
+## 05/31/2016
 Goal for the day: 
 * Categorize AND/OR of DSM-V
 
@@ -10,7 +10,7 @@ End of the day:
 ### Week 3 (05/31/2016 – 06/03/2016) 
 ***
 
-05/27/2016
+## 05/27/2016
 Goal for the day: 
 * Categorize DSM-V more based on feedback on "clarification" 
 
@@ -20,7 +20,7 @@ End of the day:
 * Gray highlights indicate symptoms that can be excluded/not necessary 
 
 ***
-05/26/2016
+## 05/26/2016
 Goal for the day:
 * Fill in Isha on DSM-V categories
 * Re-categorize using new DSM-V
@@ -34,7 +34,7 @@ End of the day:
 > Hi Ji Won - really excellent work last week. You made some very impressive progress on categorizing the diagnostic criteria; I know that data curation can be a bit painful, but you've set us up to be able to make some really interesting discoveries about the mechanics of this document. This week, we'll start doing some initial data mining on the primary symptoms you've classified so far to see what we can learn. We'll also plan out how we're going to tackle the AND/OR operators that exist in some of the more complex criteria. Keep up the great work!
 
 ***
-05/25/2016
+## 05/25/2016
 Goal for the day: 
 * Finish categorizing codes from tables 
 * Clarify certain categories with Morganne 
@@ -46,7 +46,7 @@ End of the day:
 * Started learning/set-up github 
 
 ***
-05/24/2016
+## 05/24/2016
 Goal for the day: 
 * Start categorizing DSM-V excel sheet 
 
@@ -55,7 +55,7 @@ End of the day:
 * Manual insertion of codes from tables
 
 ***
-05/23/2016 
+## 05/23/2016 
 Goal for the day:
 * Resolve issue with the DSM-V tables and codes 
 
@@ -65,7 +65,7 @@ End of Day:
 ***
 ### Week 2 (05/23/2016 – 05/30/2016) 
 ***
-05/20/2016
+## 05/20/2016
 Goal for the day:
 * Work on DSM-V 
   * Make python program more concise/more general
@@ -79,7 +79,7 @@ End of day:
   * Tables must be specified 
 
 ***
-05/19/2016
+## 05/19/2016
 Goal for the day: 
 * Look into Part II Web Scraping with Python – particularly cleaning data 
 * Work on DSM-V 
@@ -92,7 +92,7 @@ End of day:
   * Encountered problems with codes in tables 
 
 ***
-05/18/2016
+## 05/18/2016
 Goal for the day: 
 * Summarize:
   * Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
@@ -126,7 +126,7 @@ End of Day:
     * Requests>urlopenlib
 
 ***
-05/17/2016 
+## 05/17/2016 
 Goal for the Day: 
 * Start learning Web Scraping with python. Used Beautiful Soup. Beautiful Soup documentation: https://www.crummy.com/software/BeautifulSoup/bs4/doc/ .
 * For Practice: Web scraped table of nobel laureates from https://en.wikipedia.org/wiki/List_of_Nobel_laureates into Year, Name, and url link. 
@@ -135,7 +135,7 @@ End of Day:
 Started learning Web Scraping with Python. Referenced Web Scraping with Python: Collecting Data from the Modern Web by Ryan Mitchell. Will focus on Web Scraping before R programming. 
 
 ***
-05/16/2016
+## 05/16/2016
 Goal for the Day: 
 * Finish CITI Quiz  
 * Read
