@@ -1,4 +1,3 @@
-***
 05/26/2016
 Goal for the day:
 * Fill in Isha on DSM-V categories
@@ -42,68 +41,67 @@ End of Day:
 * De-bugged DSM-V & export to .txt file 
 
 ***
-Week 2 (05/23/2016 – 05/30/2016) 
+### Week 2 (05/23/2016 – 05/30/2016) 
 ***
 05/20/2016
 Goal for the day:
 * Work on DSM-V 
-o	Make python program more concise/more general
-o	Create functions 
-o	Try to figure out what to do with the table 
+  * Make python program more concise/more general
+  * Create functions 
+  * Try to figure out what to do with the table 
 
 End of day:
 * DSM-V program
-o	Generalized; concise
-o	Works for most chapters 
-o	Tables must be specified 
+  * Generalized; concise
+  * Works for most chapters 
+  * Tables must be specified 
 
 ***
 05/19/2016
 Goal for the day: 
 * Look into Part II Web Scraping with Python – particularly cleaning data 
 * Work on DSM-V 
-o	 clean-up “Schizophrenia Spectrum and Other Psychotic Disorders”
-o	see if it’s applicable to other chapters 
+  * clean-up “Schizophrenia Spectrum and Other Psychotic Disorders”
+  * see if it’s applicable to other chapters 
 
 End of day:
 * Worked on DSM-V  
-o	Tried applying it to other DSM chapters --- generally works, but not really 
-o	Encountered problems with codes in tables 
+  * Tried applying it to other DSM chapters --- generally works, but not really 
+  * Encountered problems with codes in tables 
 
 ***
 05/18/2016
 Goal for the day: 
 * Summarize:
-o	 Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
-o	A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
-o	Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
+  * Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
+  * A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
+  * Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
 * Work on Web Scraping DSM-V online 
 * Practice More Web Scraping with Web Scraping with Python 
 
 End of Day: 
 * Summarized & Practiced Part I of Web Scraping with Python
-o	RegEx, various functions – in “Web Scraping Practice…” notes 
+  * RegEx, various functions – in “Web Scraping Practice…” notes 
 * Started Web Scraping DSM-V online for “Schizophrenia Spectrum and Other Psychotic Disorders” 
-o	Process: 
-♣	Created a Skeleton “DSM-V Pattern Finder”
-•	Use for reference to understand html of website 
-•	Includes reoccurring patterns for headers, criteria sets, etc.
-♣	Created “Basic Tree of Schizophrenia Spectrum” 
-•	Copy and paste reoccurring patterns to simplify the html  
-o	Problems encountered:
-♣	
-♣	IDLE requires modules to be in the same folder (ex: requests, bs4) 
-♣	criteria.findAll(“formatting”) – returns an empty list 
-•	example: “ol”, “ul” 
-•	fix by: criteria.findAll(“ol”).findAll(“li”) 
-♣	problem finding codes when codes are inside table 
-♣	problems when codes appear more than once 
-♣	problems when "ol" does not exist – <unstructured bullet points>
-♣	repetition 
-o	Reminders: 
-♣	findAll returns a set - <ResultSet> 
-•	must go through a loop of findAll object 
-♣	Requests>urlopenlib
+  * Process: 
+    * Created a Skeleton “DSM-V Pattern Finder”
+      * Use for reference to understand html of website 
+      * Includes reoccurring patterns for headers, criteria sets, etc.
+    * Created “Basic Tree of Schizophrenia Spectrum” 
+      * Copy and paste reoccurring patterns to simplify the html  
+  * Problems encountered:
+    * IDLE requires modules to be in the same folder (ex: requests, bs4) 
+    * criteria.findAll(“formatting”) – returns an empty list 
+      * example: “ol”, “ul” 
+      * fix by: criteria.findAll(“ol”).findAll(“li”) 
+    * problem finding codes when codes are inside table 
+    * problems when codes appear more than once 
+    * problems when "ol" does not exist – <unstructured bullet points>
+    * repetition 
+  * Reminders: 
+    * findAll returns a set - <ResultSet> 
+      * must go through a loop of findAll object 
+    * Requests>urlopenlib
 
 ***
 05/17/2016 
@@ -119,16 +117,16 @@ Started learning Web Scraping with Python. Referenced Web Scraping with Python: 
 Goal for the Day: 
 * Finish CITI Quiz  
 * Read
-o	Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
-o	A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
-o	Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
+  * Rethinking the Mood and Anxiety Disorders: A Quantitative Hierarchical Model for DSM-V by David Watson, University of Iowa
+  * A History of DSM-5 Significant Review Committee by D.S. Kendler, 2013 Cambridge University Press Psychological Medicine
+  * Mind the Gap: The Importance of Pluralistic Discource in Computing Mental Health – R. Jordan Crouser
 * Start learning R programming
 
 End of Day: 
 CITI quiz completed. Readings completed. Started on R programming using datacamp, coursera, and http://cyclismo.org/tutorial/R/. 
 
 ***
-Week 1 (05/16/2016 – 05/20/2016) 
+### Week 1 (05/16/2016 – 05/20/2016) 
 ***
 
 
