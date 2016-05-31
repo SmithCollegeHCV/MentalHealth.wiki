@@ -125,3 +125,5 @@ End of the day:
 -       Filled in Isha, except for github 
 -       Orange highlighted areas needed for clarification or of confusion 
 -       Wrote list of generic orange highlighted material needed for clarification in a new sheet "clarification"
+
+> Hi Ji Won - really excellent work last week. You made some very impressive progress on categorizing the diagnostic criteria; I know that data curation can be a bit painful, but you've set us up to be able to make some really interesting discoveries about the mechanics of this document. This week, we'll start doing some initial data mining on the primary symptoms you've classified so far to see what we can learn. We'll also plan out how we're going to tackle the AND/OR operators that exist in some of the more complex criteria. Keep up the great work!
