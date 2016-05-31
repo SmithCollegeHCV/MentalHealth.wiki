@@ -1,19 +1,19 @@
 05/31/2016
 Goal for the day: 
-*Categorize AND/OR of DSM-V
+* Categorize AND/OR of DSM-V
 
 End of the day:
-*Categorized AND/OR of DSM-V
+* Categorized AND/OR of DSM-V
 
 ***
 05/27/2016
 Goal for the day: 
-*Categorize DSM-V more based on feedback on "clarification" 
+* Categorize DSM-V more based on feedback on "clarification" 
 
 End of the day: 
-*Sorted out more categorized based on feedback on "clarification"
-*Orange highlights indicate symptoms that are not categorized 
-*Gray highlights indicate symptoms that can be excluded/not necessary 
+* Sorted out more categorized based on feedback on "clarification"
+* Orange highlights indicate symptoms that are not categorized 
+* Gray highlights indicate symptoms that can be excluded/not necessary 
 
 ***
 05/26/2016
