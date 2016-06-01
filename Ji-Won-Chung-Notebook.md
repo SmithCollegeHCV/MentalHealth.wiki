@@ -1,4 +1,13 @@
 ***
+## 06/01/2016 
+Goal for the day: 
+* Work with Isha on creating the table that indicates what categories the dx is present in 
+* Find a way to categorize combinations of AND/OR
+
+End of the day: 
+* 
+
+***
 ## 05/31/2016
 Goal for the day: 
 * Categorize AND/OR of DSM-V
