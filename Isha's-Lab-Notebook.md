@@ -1,3 +1,9 @@
+Wednesday, June 1, 2016 
+-Completed the collapsing and pivoting so that the data has codes and whether or not it falls in each of the categories
+-made a method to include the "and" and"or" in the table
+-brainstormed couple of ways to analyze the data once its done
+-currently trying to make a final data file that has all the codes and categories even the ones with "and" and "or"
+
 Tuesday, May 31, 2016 
 
 I was trying to clean and collapse the revised dsm spreadsheet data in R. I spent most of the day on little things like clearing the inconsistencies , spellings that kept bringing up errors. After cleaning all the data, I reshaped it so every row has information of the code which collapsed around 1500 rows to 376. Then I was having problems pivoting the categories so there were dummy variables for each type of category. It was because the list of categories was being read as one. 
