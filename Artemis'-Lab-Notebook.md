@@ -1,5 +1,5 @@
 ***
-** Wednesday, June 1, 2016**
+**Wednesday, June 1, 2016**
 Since I now have a working game, I started trying to have the same output using D3 instead of jQuery. This proved extremely difficult, especially since the files I read are used in extremely different ways. In one case, the data I pass should the correspond to visual objects, exactly what D3 is good at doing. In the other case, the data just needs to be read into an array, and used this way. I spent most of the day attempting to use D3 for the second case, converting the file I was reading through a txt, csv, tsv, and json. However, none of these seemed to extract the data cleanly. Thus, after a good amount of frustration, I switched to trying to make the first case work. 
 ***
 **Tuesday, May 31, 2016**
