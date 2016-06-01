@@ -1,4 +1,6 @@
 Wednesday, June 1, 2016 
+
+
 -Completed the collapsing and pivoting so that the data has codes and whether or not it falls in each of the categories
 -made a method to include the "and" and"or" in the table
 -brainstormed couple of ways to analyze the data once its done
