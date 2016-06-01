@@ -5,7 +5,11 @@ Goal for the day:
 * Find a way to categorize combinations of AND/OR
 
 End of the day: 
-* 
+* Worked with Isha on creating the table -- decided to merge with R, do T/F with R & try cleaning the data with python 
+* Categorized excel sheet to fit AND/OR format 
+* Figure out algorithm for python cleaning
+* Lunch Talk 
+
 
 ***
 ## 05/31/2016
