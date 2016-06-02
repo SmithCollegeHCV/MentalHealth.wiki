@@ -1,3 +1,16 @@
+Thursday, June 2, 2016 
+
+-I was working on getting the final dataset that incorporated "and"s and "or"s.
+
+
+-As Ji Won was doing the cleaning in python, I went ahead and started looking at the  previous data and doing some analysis. I was trying PCA and factor analysis on the symptoms and also trying to  predict the chapter based on the symptoms.
+
+
+
+
+
+
+
 Wednesday, June 1, 2016 
 
 
@@ -11,6 +24,8 @@ Wednesday, June 1, 2016
 
 
 -currently trying to make a final data file that has all the codes and categories even the ones with "and" and "or"
+
+
 
 
 
