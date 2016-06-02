@@ -1,5 +1,14 @@
 ***
 ## 06/01/2016 
+Goal for the day:
+* Finish python program that sorts and/or combinations on excel sheet 
+* Read about machine learning/R 
+
+End of the day: 
+
+
+***
+## 06/01/2016 
 Goal for the day: 
 * Work with Isha on creating the table that indicates what categories the dx is present in 
 * Find a way to categorize combinations of AND/OR
