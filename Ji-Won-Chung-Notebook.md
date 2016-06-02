@@ -1,12 +1,23 @@
 ***
-## 06/01/2016 
+## 06/03/2016 
+Goal for the day: 
+* Read more R
+* Sort out "Or"s on excel manually 
+
+
+***
+## 06/02/2016 
 Goal for the day:
 * Finish python program that sorts and/or combinations on excel sheet 
 * Read about machine learning/R 
 
 End of the day: 
+* Finished python program that deletes repeats in "Chapters" and "Categories" -- exports to .txt file 
+* Does not deal with "/" or "Or"s -- decided to manually deal with those on excel 
+* Began reading about R 
+* Student Lunch Panel on applying for scholarships
 
-
+Notes: assign a new variable when using .split() ex) char = char.split() 
 ***
 ## 06/01/2016 
 Goal for the day: 
@@ -17,7 +28,7 @@ End of the day:
 * Worked with Isha on creating the table -- decided to merge with R, do T/F with R & try cleaning the data with python 
 * Categorized excel sheet to fit AND/OR format 
 * Figure out algorithm for python cleaning
-* Lunch Talk 
+* Lunch Panel: Perception and Context in Data Visualization
 
 
 ***
@@ -172,6 +183,5 @@ CITI quiz completed. Readings completed. Started on R programming using datacamp
 ***
 ### Week 1 (05/16/2016 – 05/20/2016) 
 ***
-
 
 
