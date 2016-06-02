@@ -3,7 +3,7 @@
 Goal for the day: 
 * Read more R
 * Sort out "Or"s on excel manually 
-
+* Convert .txt file --> .xls & share 
 
 ***
 ## 06/02/2016 
@@ -29,7 +29,6 @@ End of the day:
 * Categorized excel sheet to fit AND/OR format 
 * Figure out algorithm for python cleaning
 * Lunch Panel: Perception and Context in Data Visualization
-
 
 ***
 ## 05/31/2016
