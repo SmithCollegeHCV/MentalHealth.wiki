@@ -1,6 +1,6 @@
 ***
 **Thursday, June 2, 2016**
-I went back to trying to make the first file import (without objects) work, and eventually was able to do so using a csv file. 
+I went back to trying to make the first file import (without objects) work, and eventually was able to do so using a csv file. I then went on to the object making for the visualization. I decided that, instead of starting with importing the file, since I was not completely sure what this file would need to look like/contain, I would start by using a hard coded data set to create the objects. I eventually was able to show either the animals or the codes, and thus tried to implement a way of showing both together. After trying many many different things, I got to the point where I could show one line of animal-code in the svg. However, the other 7 lines were not showing up.
 
 ***
 **Wednesday, June 1, 2016**
