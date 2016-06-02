@@ -31,6 +31,9 @@ End of the day:
 * Lunch Panel: Perception and Context in Data Visualization
 
 ***
+### Week 3 (05/31/2016 – 06/03/2016) 
+
+***
 ## 05/31/2016
 Goal for the day: 
 * Categorize AND/OR of DSM-V
@@ -39,9 +42,6 @@ End of the day:
 * Categorized AND/OR of DSM-V
 
 ***
-### Week 3 (05/31/2016 – 06/03/2016) 
-***
-
 ## 05/27/2016
 Goal for the day: 
 * Categorize DSM-V more based on feedback on "clarification" 
