@@ -1,10 +1,20 @@
 ***
+### Week 4 (06/06/2016 – 06/10/2016) 
+
+***
 ## 06/03/2016 
 Goal for the day: 
 * Read more R
 * Sort out "Or"s on excel manually 
 * Convert .txt file --> .xls & share 
 
+End of the day: 
+* Read R -- chapter 4
+* Started python program on four categories of duration 
+- was able to finish collecting all the codes with duration 
+- but do not have excel files with merged codes AND symptoms next to it 
+
+Notes: Must merge an old excel file into same format as Isha's in order to start categorizing into 4 things 
 ***
 ## 06/02/2016 
 Goal for the day:
@@ -182,5 +192,4 @@ CITI quiz completed. Readings completed. Started on R programming using datacamp
 ***
 ### Week 1 (05/16/2016 – 05/20/2016) 
 ***
-
 
