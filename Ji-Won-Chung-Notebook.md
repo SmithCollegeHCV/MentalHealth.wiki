@@ -1,7 +1,8 @@
 ***
 ### Week 4 (06/06/2016 – 06/10/2016) 
-
 ***
+> Hi Ji Won - Nice work last week, this dataset is really starting to come together! Let me know how you're coming along teaching yourself R; I have some useful tutorials / labs that might help if you prefer a more hands-on approach. This week, let's see if we can finish up the AND/OR - we may need the clinicians' help on this to disambiguate!
+
 ## 06/03/2016 
 Goal for the day: 
 * Read more R
