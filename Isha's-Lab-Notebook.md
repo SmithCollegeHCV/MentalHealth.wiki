@@ -1,3 +1,5 @@
+> Hi Isha! Nice work last week; the initial results are looking promising. How did you fare with trying to predict the chapters? Also, have you been able to try out any tree-based methods yet?
+
 Thursday, June 2, 2016 
 
 -I was working on getting the final dataset that incorporated "and"s and "or"s.
