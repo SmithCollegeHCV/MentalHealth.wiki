@@ -5,6 +5,7 @@ Goal for the day:
 * Help Isha 
 
 End of the day: 
+* Finished "Intermediate R" on DataCamp
 
 
 ***
@@ -213,4 +214,3 @@ CITI quiz completed. Readings completed. Started on R programming using datacamp
 ***
 ### Week 1 (05/16/2016 – 05/20/2016) 
 ***
-
