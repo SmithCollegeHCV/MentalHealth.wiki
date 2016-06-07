@@ -1,3 +1,10 @@
+
+Monday, June 6, 2016 
+
+
+Ji Won and I went through the dsm sheet and re-organized the onsets and duration. When we were doing this found found a few mistakes in our dataset we had prepared so we spent time fixing all the errors. I am now running the simple regression model to predict chapters on the updated dataset and also starting to make a decision tree based model on it. 
+
+
 > Hi Isha! Nice work last week; the initial results are looking promising. How did you fare with trying to predict the chapters? Also, have you been able to try out any tree-based methods yet?
 
 Thursday, June 2, 2016 
