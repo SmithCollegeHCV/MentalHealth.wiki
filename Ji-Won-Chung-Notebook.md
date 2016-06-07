@@ -1,11 +1,22 @@
 ***
+## 06/07/2016
+Goal for the day: 
+* Finish "Intermediate R" on DataCamp
+* Help Isha 
+
+End of the day: 
+
+
+***
 ## 06/06/2016
 Goal for the day: 
 * Finish categorizing duration & onset manually 
 * Some more R?
 
 End of the day: 
-
+* Finished categorizing duration & onset manually (had to include prereqs)  
+* Fixed some errors in the excel sheet  
+* Completed Introduction to R on DataCamp 
 
 ***
 ### Week 4 (06/06/2016 – 06/10/2016) 
