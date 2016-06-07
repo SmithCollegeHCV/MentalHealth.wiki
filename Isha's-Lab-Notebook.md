@@ -1,4 +1,8 @@
 
+Tuesday, June 7, 2016 
+
+Tried to do some tree based classification through different packages on a training set of the data. Then I tried it on the whole dataset. I updated the pca and factor models as well. 
+
 Monday, June 6, 2016 
 
 
