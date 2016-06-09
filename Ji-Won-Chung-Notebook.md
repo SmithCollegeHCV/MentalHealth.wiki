@@ -1,10 +1,10 @@
 ***
 06/09/2016
 Goal for the day: 
-* Finish "Cleaning Data in R" on DataCAmp 
+* Finish "Cleaning Data in R" on DataCamp 
 
 End of the day: 
-
+* Finished "Cleaning Data in R" on DataCamp
 
 ***
 ## 06/08/2016
