@@ -1,4 +1,22 @@
 ***
+06/09/2016
+Goal for the day: 
+* Finish "Cleaning Data in R" on DataCAmp 
+
+End of the day: 
+
+
+***
+## 06/08/2016
+Goal for the day: 
+* Finish "Importing Data in R" on DataCamp 
+
+End of the day: 
+* Finished "Importing Data in R" -- excel part 
+* Lunch Talk by Maja Milosavljevic 
+* Organized frequencies of symptoms for those chapters that matched prediction chapters in "bagged.xls" 
+
+***
 ## 06/07/2016
 Goal for the day: 
 * Finish "Intermediate R" on DataCamp
@@ -6,7 +24,7 @@ Goal for the day:
 
 End of the day: 
 * Finished "Intermediate R" on DataCamp
-
+* Visited the Theater 
 
 ***
 ## 06/06/2016
