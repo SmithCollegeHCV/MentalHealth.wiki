@@ -1,4 +1,10 @@
 
+Wednesday & Thursday, June 8&9, 2016 
+
+I tried different unsupervised methods but mostly focused on hierichal clustering on the dsm data. Im a bit confused on how many clusters to look at but looking at 3 or 5 groups, I saw some chapters really cluster together , where as some chapters like 2, 7 overlap alot. I also tried the same thing on the corrected chapters data. 
+
+
+
 Tuesday, June 7, 2016 
 
 Tried to do some tree based classification through different packages on a training set of the data. Then I tried it on the whole dataset. I updated the pca and factor models as well. 
