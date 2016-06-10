@@ -1,15 +1,22 @@
 ***
-06/09/2016
+## 06/10/2016
 Goal for the day: 
-* Finish "Cleaning Data in R" on DataCamp 
+* Finish "Intro to Statistics with R: Introduction" in DataCamp
+* Start "Introduction to Machine Learning" in DataCamp 
+* Start reading "An Introduction to Statistical Learning with Applications in R" 
+
+***
+## 06/09/2016
+Goal for the day: 
+* Finish "Cleaning Data in R" in DataCamp 
 
 End of the day: 
-* Finished "Cleaning Data in R" on DataCamp
+* Finished "Cleaning Data in R" in DataCamp
 
 ***
 ## 06/08/2016
 Goal for the day: 
-* Finish "Importing Data in R" on DataCamp 
+* Finish "Importing Data in R" in DataCamp 
 
 End of the day: 
 * Finished "Importing Data in R" -- excel part 
