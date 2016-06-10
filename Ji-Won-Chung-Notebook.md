@@ -5,6 +5,11 @@ Goal for the day:
 * Start "Introduction to Machine Learning" in DataCamp 
 * Start reading "An Introduction to Statistical Learning with Applications in R" 
 
+End of the day: 
+*  Finished "Intro to Statistics with R: Introduction" in DataCamp
+*  Started reading "An Introduction to Statistical Learning with Applications in R" 
+*  Started  "Introduction to Machine Learning" in DataCamp 
+
 ***
 ## 06/09/2016
 Goal for the day: 
