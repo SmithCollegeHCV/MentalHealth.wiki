@@ -1,3 +1,18 @@
+## 06/14/2016
+Data Science REU at Worcester Polytechnic Institute
+
+## 06/13/2016
+Goal for the day: 
+* Start Machine Learning 
+
+End of the day: 
+* Started taking pictures of hats 
+* Finished Chapters 1 - 2 of  "An Introduction to Statistical Learning with Applications in R" 
+* Started "Data Manipulation in R with dplyr" in DataCamp 
+* Started organizing clinician-categorized "DSM" on R -- got rid of unnecessary blank rows&columns 
+
+***
+### Week 4 (06/13/2016 – 06/20/2016)
 ***
 ## 06/10/2016
 Goal for the day: 
