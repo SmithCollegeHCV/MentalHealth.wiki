@@ -12,7 +12,7 @@ End of the day:
 * Started organizing clinician-categorized "DSM" on R -- got rid of unnecessary blank rows&columns 
 
 ***
-### Week 4 (06/13/2016 – 06/20/2016)
+### Week 5 (06/13/2016 – 06/20/2016)
 ***
 ## 06/10/2016
 Goal for the day: 
