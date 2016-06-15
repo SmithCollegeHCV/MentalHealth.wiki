@@ -1,5 +1,16 @@
+**Wednesday, June 15, 2016**
+***
+**Tuesday, June 14 2016**
+Today, we all took a trip to Worcester Polytechnic Institute, to meet with Professor Lane and his summer students and learn about both their projects and their school. This trip took the whole day, so I was unable to work on any other projects today.
+***
+**Monday, June 13, 2016**
+I had a doctor's appointment today, so I worked remotely. I continued working with PhotoScan, and did research online to see what other people have found to work best. I tried to implement some of these ideas, and was able to get a good representation of an object I had taken pictures of. However, it is extremely small and far away in the view of the PhotoScan screen. I was not able to figure out why this was happening.
+***
+**Friday, June 10, 2016**
+Since we are at the point where we need to wait for the clinicians to look through the data, and thus are at a bit of a standstill, I was not able to work on this project today. Instead, I started experimenting with the 3D Costume Scanning project. Installed PhotoScan, and started working with this, trying to figure out how I could get the scan to come out best. I tried different objects and different backgrounds, including keeping the background steady and moving the object, or keeping the object steady and moving around the object.
+***
 **Thursday, June 9, 2016**
-After work yesterday, I thought of a way to make the most correct value go be indexed first in the list of possibly correct elements. I implemented that this morning, however this does not properly order all of the elements, it just puts the most correct one on top-- and it does not always work. I took a break from this problem and changed the green/red text indicating conditions that are met and those that are not to bold/crossed-out. I also changed all chapter numbers to the names of the chapters, and made each link to the chapter online. I then went back to trying to solve the previous problem. Finally, I was able to solve this problem, and the program is at a point where I cannot do much more with it until the data is a little more developed.
+After work yesterday, I thought of a way to make the most correct value go be indexed first in the list of possibly correct elements. I implemented that this morning, however this does not properly order all of the elements, it just puts the most correct one on top-- and it does not always work. I took a break from this problem and changed the green/red text indicating conditions that are met and those that are not to bold/crossed-out. I also changed all chapter numbers to the names of the chapters, and made each link to the chapter online. I then went back to trying to solve the previous problem. Finally, I was able to solve it, and the program is at a point where I cannot do much more with it until the data is a little more developed.
 ***
 **Wednesday, June 8, 2016**
 After getting the three sections to appear, I worked on consolidating the "possibly correct" dataset to make sure that when diagnoses move from the correct to incorrect areas, they do not leave gaps. I then tried to work on getting the correct area to organize itself based on how correct each diagnosis was-- the one in which everything is met is at the top, and as you go down fewer parts of the diagnosis are met. However, I had some trouble with this, so I took a break and moved on to displaying the questions that had been asked, and the answers to those. Once I got the log working, I started formatting the webpage a little more using CSS.
