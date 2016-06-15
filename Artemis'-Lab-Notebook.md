@@ -1,4 +1,5 @@
 **Wednesday, June 15, 2016**
+This morning was spent mostly listening to/attending talks. In the afternoon, I looked at some of the things we had learned in the talks, and then started to learn R. However, I was not able to get very far in R before the end of the day.
 ***
 **Tuesday, June 14 2016**
 Today, we all took a trip to Worcester Polytechnic Institute, to meet with Professor Lane and his summer students and learn about both their projects and their school. This trip took the whole day, so I was unable to work on any other projects today.
