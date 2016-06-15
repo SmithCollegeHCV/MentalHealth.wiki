@@ -1,5 +1,5 @@
 ## 06/14/2016
-Data Science REU at Worcester Polytechnic Institute
+Meeting with other summer student researchers in Data Science at Worcester Polytechnic Institute
 
 ## 06/13/2016
 Goal for the day: 
