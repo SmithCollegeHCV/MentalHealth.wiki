@@ -1,3 +1,6 @@
+**Thursday, June 16, 2016**
+Once again, the data was not ready for me to continue working on my project. Instead, I worked on getting through R tutorials, and was able to complete a good amount of the first of two website tutorials I would like to get through until I can continue working on the Mental Health project.
+***
 **Wednesday, June 15, 2016**
 This morning was spent mostly listening to/attending talks. In the afternoon, I looked at some of the things we had learned in the talks, and then started to learn R. However, I was not able to get very far in R before the end of the day.
 ***
