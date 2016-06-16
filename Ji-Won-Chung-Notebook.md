@@ -1,3 +1,11 @@
+## 06/16/2016
+* 
+
+## 06/15/2016
+* Talk about crowd sourcing 
+* SURF talk -- The voice 
+* Made Paper Wigs 
+
 ## 06/14/2016
 Meeting with other summer student researchers in Data Science at Worcester Polytechnic Institute
 
