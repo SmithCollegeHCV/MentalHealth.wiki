@@ -13,7 +13,7 @@ End of the day:
 * Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Duplicate Or.py" to create "160616 DSM with Duplicate OR.txt" which is a text file with ONLY the rows with "or's" in the category column
 * Converted "DSM with Duplicate with Removed Or.txt" --> "160606 DSM with Removed Or" in csv and xls version 
 * Converted "DSM with Duplicate with Duplicate Or.txt" --> "160606 DSM with Duplicate Or" in csv and xls version
-* Sent Isha the  "160606 DSM with Duplicate Or" &  "160606 DSM with Removed Or" CSV files to manually merge the two without the "/" or "or's" in the category column
+* Sent Isha the  "160606 DSM with Duplicate Or" &  "160606 DSM with Removed Or" CSV files to manually merge the two without the "/" or "or's" in the category column and with the binary T/F --> "Pivot_wsymptoms.csv" 
 
 
 ## 06/15/2016
