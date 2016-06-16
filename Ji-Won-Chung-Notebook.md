@@ -1,5 +1,18 @@
 ## 06/16/2016
-* 
+Goal for the day: 
+* Help Isha clean/pivot data in R
+
+End of the day:
+* Took clinician-approved DSM categorized excel file "validated_classification.xlsx"
+* Based off Isha's R code --> created "MergeAll.R"  
+* "MergeAll.R" collapses all chapters, symptoms, and categories by codes of "validated_classification.xlsx" and exported it to "160616 Merged.csv"
+* Convert "160616 Merged.csv" --> "160616 Merged.xls"
+* Put "160616 Merged.xls" into "DSM Redundancy Eliminator.py" program to rid of redundancies in chapters and categories --> Saved as "160616 Merged Text.txt" 
+* "160616 Merged Text.txt" --> "160616 Merged and Cleaned XLS.xls" or "160616 Merged and Cleaned CSV.csv") 
+* Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Remove Or.py" to create "160616 DSM with Removed Or. txt" which is a text file with the rows with "or's" in the category column removed
+* Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Duplicate Or.py" to create "160616 DSM with Duplicate OR,txt" which is a text file with ONLY the rows with "or's" in the category column
+*
+
 
 ## 06/15/2016
 * Talk about crowd sourcing 
