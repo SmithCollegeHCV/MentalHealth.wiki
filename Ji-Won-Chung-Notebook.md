@@ -10,8 +10,10 @@ End of the day:
 * Put "160616 Merged.xls" into "DSM Redundancy Eliminator.py" program to rid of redundancies in chapters and categories --> Saved as "160616 Merged Text.txt" 
 * "160616 Merged Text.txt" --> "160616 Merged and Cleaned XLS.xls" or "160616 Merged and Cleaned CSV.csv") 
 * Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Remove Or.py" to create "160616 DSM with Removed Or. txt" which is a text file with the rows with "or's" in the category column removed
-* Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Duplicate Or.py" to create "160616 DSM with Duplicate OR,txt" which is a text file with ONLY the rows with "or's" in the category column
-*
+* Took "160616 Merged and Cleaned XLS.xls" and ran through "160603 Duplicate Or.py" to create "160616 DSM with Duplicate OR.txt" which is a text file with ONLY the rows with "or's" in the category column
+* Converted "DSM with Duplicate with Removed Or.txt" --> "160606 DSM with Removed Or" in csv and xls version 
+* Converted "DSM with Duplicate with Duplicate Or.txt" --> "160606 DSM with Duplicate Or" in csv and xls version
+* Sent Isha the  "160606 DSM with Duplicate Or" &  "160606 DSM with Removed Or" CSV files to manually merge the two without the "/" or "or's" in the category column
 
 
 ## 06/15/2016
