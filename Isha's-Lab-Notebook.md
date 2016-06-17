@@ -1,5 +1,5 @@
 
-Friday , June 17
+**Friday , June 17**
 
 I was trying correlation analysis on the new dsm merged and pivoted data. I saw that no two variables were strongly correlated with each other.
 
@@ -7,27 +7,27 @@ I was then trying to run PCA and Multiple corresponding analysis on  the new dat
 
 
 
-Thursday, June 16, 2016
+**Thursday, June 16, 2016**
 
 Me and Ji Won  started cleaning and pivoting the verified data. Since the clinician data had slightly different categories and structures.  My initial code wouldn't run on this new structure and since we also wanted to include specific symptom column , so I had to write new code to clean and merge the data.  I had cleaned and merged the data in R and Ji Won  cleaned the data more got rid of repeating chapters in Python. She extracted all the entries with "or"s in them and I duplicated all the entries manually. I then took the new file and pivoted them as dummies in  R.
 
 After we spent the whole day cleaning the data , I tried Jordan's randomForest code on  the new data. The predictions were much better than before. I then deleted few columns without any data like judgement etc.
 
 
-Wednesday, June 15, 2016
+**Wednesday, June 15, 2016**
 
 Heard the talk on crowdsourcing to cure Alzheimers (it was really cool).I was then trying to pivot the validated  data but my code wasn't working for some reason. 
 
 In the afternoon , I headed to the theater building to make paper wigs with Kiki. We made scalps for the paper wigs and learned how to make the paper into structures like hair. I learned a lot about the fashion in 1920s and 1960s. It was really interesting.
 
 
-Tuesday, June 14, 2016 
+**Tuesday, June 14, 2016** 
 
 Trip to WPI
 
 
 
-Monday, June 13, 2016 
+**Monday, June 13, 2016 
 
 
 As we were waiting for clinicians to  recheck and fix the data, I took pictures of the hats for our 3d model. I also spent the day playing with the agisoft software and learning how it works. 
