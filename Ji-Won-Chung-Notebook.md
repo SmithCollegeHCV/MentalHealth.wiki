@@ -1,3 +1,6 @@
+## 06/17/2016
+Just some more R with "An Introduction to Statistical Learning with Applications in R" 
+
 ## 06/16/2016
 Goal for the day: 
 * Help Isha clean/pivot data in R
