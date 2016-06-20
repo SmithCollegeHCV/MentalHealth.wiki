@@ -1,3 +1,9 @@
+**Monday, June 20, 2016**
+Working remotely, I finished the R tutorials I was working on. I then moved on to starting the poll to determine what the correct categorization for certain disputed symptoms are. Isha, JiWon, and I first worked together to understand exactly what the poll would be testing. I then moved on to going through the DSM Symptoms and the validated_classifications sheets, and marking the discrepancies between them. This proved more difficult than it would seem, as many of the symptoms only appeared in one of the two sheets. I finally found a system that worked for me, and got through about 1/3 of the symptoms. 
+***
+**Friday, June 17, 2016**
+Today, I continued the R tutorials and almost finished everything I wanted to get through-- I only have a couple more tutorials to complete. 
+***
 **Thursday, June 16, 2016**
 Once again, the data was not ready for me to continue working on my project. Instead, I worked on getting through R tutorials, and was able to complete a good amount of the first of two website tutorials I would like to get through until I can continue working on the Mental Health project.
 ***
