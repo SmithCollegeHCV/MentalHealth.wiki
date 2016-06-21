@@ -1,3 +1,7 @@
+**Monday , June 20**
+
+Finished making paper wigs with Kiki and Cora for the hats.
+Discussed and cleared confusion with Artemis on making the polls for the clinicians.
 
 **Friday , June 17**
 
