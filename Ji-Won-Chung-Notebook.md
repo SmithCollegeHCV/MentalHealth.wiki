@@ -1,3 +1,19 @@
+## 06/23/2016 
+Creating a survey for clinicians to clarify certain categories on "Assessment" -- shared google form 
+
+## 06/22/2016 
+Looked over "Contested Symptoms" Artemis wrote and compiled confusing categories regarding duration. 
+
+## 06/21/2016 
+Practiced more R with "An Introduction to Statistical Learning with Applications in R" and exercises of "Introduction to Machine Learning" in DataCamp.
+
+## 06/20/2016
+Made paper wigs. 
+
+***
+### Week 6 (06/20/2016 – 06/25/2016)
+***
+
 ## 06/17/2016
 Just some more R with "An Introduction to Statistical Learning with Applications in R" 
 
@@ -38,7 +54,7 @@ End of the day:
 * Started organizing clinician-categorized "DSM" on R -- got rid of unnecessary blank rows&columns 
 
 ***
-### Week 5 (06/13/2016 – 06/20/2016)
+### Week 5 (06/13/2016 – 06/17/2016)
 ***
 ## 06/10/2016
 Goal for the day: 
