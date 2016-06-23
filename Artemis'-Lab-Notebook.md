@@ -1,3 +1,6 @@
+**Wednesday, June 22, 2016**
+Today, I reconvened with Isha and JiWon and explained to them where in the process of making the poll I was. I then continued to scrub the data, and remove any extra or unnecessary questions. Finally, we worked on making the actual google form that we are going to use to make and record the results of the poll.
+***
 **Tuesday, June 21, 2016**
 I continued my work on the clinician poll today. I finished comparing all of the symptoms between how we had categorized them and how the clinicians had categorized them. I also found that many of the exact same symptoms were classified many different ways by the clinicians. I then went through all of the contested symptoms, and cleaned the data, both by getting rid of extra information and by taking away symptoms that could be adequately answered by a different one. For example, all of the symptoms regarding substance withdrawal should be classified the same no matter what the substance is, so I generalized the symptom and only included one version of this. At the end of the day, I was left with 80 questions. 
 ***
