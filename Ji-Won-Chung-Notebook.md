@@ -1,3 +1,18 @@
+## 06/27/2016 
+* Some more R with swirl()
+* Used sklearn on jupyter to create tree. http://scikit-learn.org/stable/modules/tree.html 
+* Need to put "160627 BinarySheet.xls" into array format 
+* "160627 Binary List Returner.py" & "1606027 Code List Returner.py" --> returns binaries & codes in list format in .txt 
+* "160627 List of Binaries.txt" and "160627 List of Codes.txt" (need to transpose Code List - and get rid of brackets manually) 
+* Problem with creating a graph in an image -- error: Image not found 
+
+***
+### Week 6 (06/27/2016 – 07/01/2016)
+***
+
+## 06/24/2016 
+Some more R with swirl() package.
+
 ## 06/23/2016 
 Creating a survey for clinicians to clarify certain categories on "Assessment" -- shared google form 
 
