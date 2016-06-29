@@ -1,3 +1,34 @@
+
+**Wednesday, June 29**
+Finished Into to Python fro DataScience on DataCamp.
+Help Ji Won navigate and interpret the results of the model. Compared and discussed the similarities and difference in results with our previous model that predicted the Chapters. 
+
+**Tuesday, June 28**
+Showed Ji won the python package and code I found to do the tree. 
+Since were building our model in Python , I  resumed learning Python.
+
+**Monday, June 27**
+Tried to find a away to merge multiple trees in R and a package that can handle more than 32 levels on a classification. Unfortunately its not compatible run on my R or the smith R server. I instead found a way to build trees in python which wouldn't have this limit.
+
+
+
+
+**Friday, June 24**
+Remotely worked on recreating the random forest to predict the trees.
+Tried making trees on subset of groups of variables , 
+
+
+
+**Thursday, June 23**
+Added the "or" categories  in the questions and went through the symptoms to find any symptoms with withdrawl that may seem confusing to classify.
+Updated all the questions and its options in a google doc for the Survey
+
+
+**Wednesday , June 22**
+
+Met with Ji won and skyped in with Artemis on making the poll questions for Clinicians
+Worked on Artemis' list of symptoms and classification with discrepancies and made an initial Google form .
+
 **Monday , June 20**
 
 Finished making paper wigs with Kiki and Cora for the hats.
