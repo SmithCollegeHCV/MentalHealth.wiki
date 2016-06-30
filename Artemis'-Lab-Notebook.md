@@ -1,5 +1,14 @@
-**Monday, June 27, 2016**
+**Thursday, June 30, 2016**
 
+***
+**Wednesday, June 29, 2016**
+I spent the day doing a combination of R tutorials and looking at lab websites to get ideas for how our own website could look. I also spent a good part of the day with Isha and Ji Won, working on making the tree produce the desired output.
+***
+**Tuesday, June 28, 2016**
+I continued working on learning R today. However, a little after halfway through the day, I got quite tired of the constant tutorials and took a break to start possibly working on making a website for our lab. I started by looking at other labs' websites, and compiling a list of what I liked and what I didn't like about them.
+***
+**Monday, June 27, 2016**
+I worked on more R tutorials today, starting from where I left off last week. 
 ***
 **Friday, June 24, 2016**
 Today, I was at the LACS (Liberal Arts Computer Science) Conference at Williams College.
