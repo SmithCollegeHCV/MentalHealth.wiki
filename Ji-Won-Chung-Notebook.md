@@ -1,3 +1,31 @@
+## 06/30/2016 
+* Created "Ranker.py":
+* "Ranker.py" reads in excel sheet of "160629 Random Forest Data Variable Importance.xls" and writes a file of all the positions in a .txt file called "160630 Positions.txt"
+* It then takes the dataframe from both files to create one huge dataframe that has information regarding (category, features_imporatance, position) of each tree for each forest we make 
+* The program is generalizable -- we can change the program based on [nforests = 20, topPosition = 10] 
+* Key thing to note: creating a zeroList -- and using the same zeroList for each value of the dictionary creates a problem when updating the dictionary -- the dictionary updates the same zeroList, hence all values equally 
+* Key thing to note: Need to manually take out information/specific rows out of "160629 Random Forest Data Variable Importance.xls"  
+
+## 06/29/2016 
+* semi-fixed error problem with image -- .svg files cann create graphs 
+* Created "Model 2 - without prereq, duration, onset":
+* Model 2 takes "160629 List of Codes.txt" and "160629 List of Binaries.txt" created by "160627 Code List Returner.py" and "160627 Binary List Returner.py" -- but unlike the 160627 versions, these do not have prereq, duration, or onset  
+* Model 2 creates a tree  "mhModel2.svg" and also returns "mhModel2.dot"
+* Created "Model 3 - Random Forest without prereq, duration, onset": 
+* Model 3 uses sklearn, pandas, numpy and reads in a csv of "160629 List of Codes.txt" and "160629 List of Binaries.txt" to create a "160629 Random Forest Data Variable Importance.txt"
+* "160629 Random Forest Data Variable Importance.txt" is the file with all the sqrt feqture_importances_ in order
+* Model 3 is generalizable: can change how many forests you want to create and which of the top "____" rankings of the feature_importances one needs 
+* Key thing to note: cannot tell what the "values =[ ]" on the graph necessarily mean 
+* Key thing to note: Needed to change numpy.array for X into boolean
+
+
+## 06/28/2016 
+* Tried fixing the error from 06/27/2016  
+* model.eps works on terminal, but nothing else
+* learned some more R on swirl()
+* Key thing to note: to fit the tree, clf.fit(X,Y) --> X,Y is necessary, because clf.fit(X, Y) seems to only accept numpy.arrays 
+* Model 1 returns "mhModel.eps" and "mhModel.dot" and "mhModel.svg"
+
 ## 06/27/2016 
 * Some more R with swirl()
 * Used sklearn on jupyter to create tree. http://scikit-learn.org/stable/modules/tree.html 
@@ -5,6 +33,7 @@
 * "160627 Binary List Returner.py" & "1606027 Code List Returner.py" --> returns binaries & codes in list format in .txt 
 * "160627 List of Binaries.txt" and "160627 List of Codes.txt" (need to transpose Code List - and get rid of brackets manually) 
 * Problem with creating a graph in an image -- error: Image not found 
+* Worked on "Model 1 - with everything" in jupyter --- creates a model of the decision tree using "160627 List of Codes.txt" and "160627 List of Binaries.txt" 
 
 ***
 ### Week 6 (06/27/2016 – 07/01/2016)
