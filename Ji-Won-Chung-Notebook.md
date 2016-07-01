@@ -1,7 +1,11 @@
+## 07/01/2016 
+
 ## 06/30/2016 
 * Created "Ranker.py":
 * "Ranker.py" reads in excel sheet of "160629 Random Forest Data Variable Importance.xls" and writes a file of all the positions in a .txt file called "160630 Positions.txt"
 * It then takes the dataframe from both files to create one huge dataframe that has information regarding (category, features_imporatance, position) of each tree for each forest we make 
+* Creates a dictionary "posfreq_dict" : keys are category names and values are a lists that tells you how many times that category has appeared in a specific position -- position is the index of the list 
+* Creates a dictionary "posrate_dict" : keys are category names and values are a list that tells you the % of the frequency in which the category appeared in a specific position (position = index of the list) over 'n' # of forests
 * The program is generalizable -- we can change the program based on [nforests = 20, topPosition = 10] 
 * Key thing to note: creating a zeroList -- and using the same zeroList for each value of the dictionary creates a problem when updating the dictionary -- the dictionary updates the same zeroList, hence all values equally 
 * Key thing to note: Need to manually take out information/specific rows out of "160629 Random Forest Data Variable Importance.xls"  
