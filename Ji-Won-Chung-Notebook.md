@@ -1,4 +1,5 @@
 ## 07/01/2016 
+* Added in "Ranker.py" -- way to get rid of unnecessary rows "Name:0, dtype:" -- no longer to delete these rows from "(Date) Random Forest Data Variable Importance.xls" manually 
 
 ## 06/30/2016 
 * Created "Ranker.py":
