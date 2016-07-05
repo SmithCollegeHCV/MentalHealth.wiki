@@ -1,5 +1,8 @@
+**Friday, July 1, 2016**
+I worked on creating the second survey today. I preliminarily worked with Isha on figuring out which diagnostic categories to keep, and which to get rid of, as well as which we would ask about in the survey. 
+***
 **Thursday, June 30, 2016**
-
+Today, I started working on figuring out how to automatically determine the left/right code from the tree that is produced. This proved quite difficult, as Ji Won says she does not have the exact output that the tree will be in, so I could only plan out ways to accomplish this rather than test them out. 
 ***
 **Wednesday, June 29, 2016**
 I spent the day doing a combination of R tutorials and looking at lab websites to get ideas for how our own website could look. I also spent a good part of the day with Isha and Ji Won, working on making the tree produce the desired output.
