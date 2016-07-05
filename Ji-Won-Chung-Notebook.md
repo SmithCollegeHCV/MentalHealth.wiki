@@ -1,3 +1,16 @@
+## 07/05/2016
+* Created "A Name" in jupyter notebook (Note to self: think of better names plllleeeaaaassseee smh with your naming skills):
+* "A Name" combines "Ranker" & "Model 3 - Random Forest without prereq, duration, onset"
+* Key thing to note: "A Name" writes data frames direclty to excel files -- .txt files are no longer necessary 
+* Key thing to note: close files after each loop 
+* Key thing to note: Should make functions for "A Name" & comment better 
+* Key thing to note: Changed 'number_of_forests' to 'number_of_trees'
+* For next time: find the attribute of each tree -- accumulate that info to create the heat map --- don't try to rebuild the model -- just extract feature_importance
+
+***
+### Week 7 (07/05/2016 – 07/08/2016)
+***
+
 ## 07/01/2016 
 * Added in "Ranker.py" -- way to get rid of unnecessary rows "Name:0, dtype:" -- no longer to delete these rows from "(Date) Random Forest Data Variable Importance.xls" manually 
 
