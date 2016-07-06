@@ -1,3 +1,11 @@
+**Tuesday, July 5**
+Tried do Hierarchical Clustering  on the data with the codes. The clusters and dendograms dont show any of the codes and I am sure if the model was working. Since the whole data is categorical , the clustering might not be going well. Going to try Two Step Cluster Analysis tomorrow.
+
+
+**Friday, June 30**
+Looked into the frequency of the the categories to see how many times each categories showed up. It showed that a lot of the categories show up less than 15 times in the data. Recategorized the some of the symptom categories in our pivoted data. 
+
+
 
 **Wednesday, June 29**
 Finished Into to Python fro DataScience on DataCamp.
