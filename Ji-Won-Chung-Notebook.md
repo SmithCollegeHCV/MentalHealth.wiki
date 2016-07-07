@@ -1,3 +1,5 @@
+> Nice work on "A Name" (agreed, we've really got to work on your naming skillz :-P); I'd love to see what the new heatmaps look like. Also, a quick gotcha: the attributes of the RandomForestClassifier all have extra underscores after them (`feature_importances_`, `estimators_,` etc.)
+
 ## 07/05/2016
 * Created "A Name" in jupyter notebook (Note to self: think of better names plllleeeaaaassseee smh with your naming skills):
 * "A Name" combines "Ranker" & "Model 3 - Random Forest without prereq, duration, onset"
