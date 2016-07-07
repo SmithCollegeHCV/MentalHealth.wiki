@@ -22,7 +22,7 @@
 * Key thing to note: close files after each loop 
 * Key thing to note: Should make functions for "A Name" & comment better 
 * Key thing to note: Changed 'number_of_forests' to 'number_of_trees'
-* For next time: find the attribute of each tree -- accumulate that info to create the heat map --- don't try to rebuild the model -- just extract feature_importance
+* For next time: find the attribute of each tree -- accumulate that info to create the heat map --- don't try to rebuild the model -- just extract feature_importances_
 
 ***
 ### Week 7 (07/05/2016 – 07/08/2016)
@@ -49,7 +49,7 @@
 * Created "Model 3 - Random Forest without prereq, duration, onset": 
 * Model 3 uses sklearn, pandas, numpy and reads in a csv of "160629 List of Codes.txt" and "160629 List of Binaries.txt" to create a "160629 Random Forest Data Variable Importance.txt"
 * "160629 Random Forest Data Variable Importance.txt" is the file with all the sqrt feqture_importances_ in order
-* Model 3 is generalizable: can change how many forests you want to create and which of the top "____" rankings of the feature_importances one needs 
+* Model 3 is generalizable: can change how many forests you want to create and which of the top "____" rankings of the feature_importances_ one needs 
 * Key thing to note: cannot tell what the "values =[ ]" on the graph necessarily mean 
 * Key thing to note: Needed to change numpy.array for X into boolean
 
