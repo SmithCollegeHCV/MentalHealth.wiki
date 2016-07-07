@@ -1,9 +1,11 @@
 ## 07/07/2016 
-* Worked on "A Name":
-* Created some functions -- to simplify code: "heatmap", "posfreqDict", "posrateDict" 
+* Worked on "HeatMap Creator, varying number of features": 
+* Created some functions -- to simplify code
 * Changed some variable names -- number_of_trees => ntrees
-* Key thing to note: in order to concat dataframes on pandas ---> create a list of the dataframes to combine < ex: frames = [df1, df2] df3 = pandas.concat(frames) >
-
+* Key thing to note: in order to concat dataframes on pandas ---> create a list of the dataframes to combine < ex: frames = [df1, df2] df3 = pandas.concat(frames) 
+* Key thing to note: dataframe.columns = ['a', 'b', 'c'] #renames columns into 'a', 'b', 'c'  of dataframe
+* Key thing to note: Assigning df1[3] = df2 means that you are creating a new column in df1 called '3' 
+* Key thing to note: If a column is considered an "index" it is not "data" in your dataframe --> can fix this problem: dataframe.reset_index() 
 
 ## 07/06/2016
 * Worked on "A Name" 
