@@ -1,5 +1,8 @@
+> Great! Let's catch up this afternoon (Jul. 7th) to chat about the automatically-generated survey questions you've been working on. We've also gotten 9 responses to the first survey, so let's incorporate those results into the dataset as well.
+
 **Friday, July 1, 2016**
-I worked on creating the second survey today. I preliminarily worked with Isha on figuring out which diagnostic categories to keep, and which to get rid of, as well as which we would ask about in the survey. 
+I worked on creating the second survey today. I preliminarily worked with Isha on figuring out which diagnostic categories to keep, and which to get rid of, as well as which we would ask about in the survey.
+
 ***
 **Thursday, June 30, 2016**
 Today, I started working on figuring out how to automatically determine the left/right code from the tree that is produced. This proved quite difficult, as Ji Won says she does not have the exact output that the tree will be in, so I could only plan out ways to accomplish this rather than test them out. 
