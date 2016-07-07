@@ -1,3 +1,14 @@
+## 07/07/2016 
+* Worked on "A Name":
+* Created some functions -- to simplify code: "heatmap", "posfreqDict", "posrateDict" 
+* Changed some variable names -- number_of_trees => ntrees
+* Key thing to note: in order to concat dataframes on pandas ---> create a list of the dataframes to combine < ex: frames = [df1, df2] df3 = pandas.concat(frames) >
+
+
+## 07/06/2016
+* Worked on "A Name" 
+* Read about basic decision trees, bagging, &  forests 
+
 > Nice work on "A Name" (agreed, we've really got to work on your naming skillz :-P); I'd love to see what the new heatmaps look like. Also, a quick gotcha: the attributes of the RandomForestClassifier all have extra underscores after them (`feature_importances_`, `estimators_,` etc.)
 
 ## 07/05/2016
