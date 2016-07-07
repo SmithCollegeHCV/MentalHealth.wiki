@@ -1,3 +1,5 @@
+> Cool, let's catch up this afternoon (Jul. 7th) to take a look at the clustering/dendrogram results and see if we can figure out what's going on.
+
 **Tuesday, July 5**
 Tried do Hierarchical Clustering  on the data with the codes. The clusters and dendograms dont show any of the codes and I am sure if the model was working. Since the whole data is categorical , the clustering might not be going well. Going to try Two Step Cluster Analysis tomorrow.
 
