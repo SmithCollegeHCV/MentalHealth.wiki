@@ -1,3 +1,9 @@
+**Wednesday, July 6, 2016**
+I continued my work on the survey questions today. After saving the data, I started cleaning it a bit. I got rid of the symptoms without a code, as well as those categorized as duration, onset, or prereq. I also had to work on debugging a bit.
+***
+**Tuesday, July 5, 2016**
+Today, I worked on creating the java file that will automatically generate the survey questions. Since reading and writing files in java is not something I had much experience with, it took some time for me to get adjusted. I then was able to import the two files with the data we need.
+***
 > Great! Let's catch up this afternoon (Jul. 7th) to chat about the automatically-generated survey questions you've been working on. We've also gotten 9 responses to the first survey, so let's incorporate those results into the dataset as well.
 
 **Friday, July 1, 2016**
