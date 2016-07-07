@@ -1,3 +1,6 @@
+**Thursday, July 7, 2016**
+Working on the automated questions, I was able to get all the information I need and store it correctly. This took some work, since I had to clean up any excess on the diagnosis names, and since some codes included more than one (meaning I had to only look at the first code to get a name). I then began to read through the information about how the text file needs to look in order for the questions to turn out well, as it is quite specific.
+***
 **Wednesday, July 6, 2016**
 I continued my work on the survey questions today. After saving the data, I started cleaning it a bit. I got rid of the symptoms without a code, as well as those categorized as duration, onset, or prereq. I also had to work on debugging a bit.
 ***
