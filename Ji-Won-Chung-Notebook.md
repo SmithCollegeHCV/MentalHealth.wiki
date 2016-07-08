@@ -1,3 +1,8 @@
+## 07/08/2016 
+* sklearn decision tree -- doesn't have that many features --> look into https://pypi.python.org/pypi/DecisionTree
+* To download:
+pip install https://pypi.python.org/packages/a1/22/fabc080239e5ecc3ca9370c9dc417360515f03eb31f3c44c4071bcfacd3f/DecisionTree-3.4.3.tar.gz
+
 ## 07/07/2016 
 * Worked on "HeatMap Creator, varying number of trees" (previously "A Name"): 
 * Created some functions -- to simplify code
