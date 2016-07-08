@@ -1,3 +1,14 @@
+**Friday , July 8**
+-from the survey results , going to ammend our data from the answers that were unanimous. In a few questions , the clinicans had different answers , not sure what to do with that,
+
+- Going to also try factor analysis on the data
+
+
+
+
+**Wednesday, Thursday , July 6&7**
+Worked more on the clustering. I made a new data set by taking out the Code column and instead defined it as the label of the  rows in the data. This would only work if each code was unique so for the codes that repeated I made them slightly different (eg: F60.0a , F60.b) . Then I ran hierarchical clustering and k-means on them. I tried a few clusters and the more clusters we make the accuracy improves. I emailed Jordan some of dendograms and results. I also put up the code and plots in the google drive.
+
 > Cool, let's catch up this afternoon (Jul. 7th) to take a look at the clustering/dendrogram results and see if we can figure out what's going on.
 
 **Tuesday, July 5**
