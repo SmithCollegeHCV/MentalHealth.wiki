@@ -1,7 +1,7 @@
 **Friday , July 8**
 
 
--from the survey results , going to ammend our data from the answers that were unanimous. In a few questions , the clinicans had different answers , not sure what to do with that,
+- From the survey results , going to ammend our data from the answers that were unanimous. In a few questions , the clinicans had different answers , not sure what to do with that,
 
 - Going to also try factor analysis on the data
 
