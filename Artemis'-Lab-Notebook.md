@@ -1,3 +1,6 @@
+**Friday, July 8, 2016**
+From home, I continued working on the survey. I studied the text formatting as much as possible, and made a text file that hopefully will translate into a formatted survey. I could not find how to make certain text italics or bold, but hopefully everything else will have been taken care of. Since I was at home, I was not able to actually test the file I created, so I will wait until Monday to see how it holds up.
+***
 **Thursday, July 7, 2016**
 Working on the automated questions, I was able to get all the information I need and store it correctly. This took some work, since I had to clean up any excess on the diagnosis names, and since some codes included more than one (meaning I had to only look at the first code to get a name). I then began to read through the information about how the text file needs to look in order for the questions to turn out well, as it is quite specific.
 ***
