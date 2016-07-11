@@ -1,3 +1,9 @@
+07/11/2016
+
+***
+### Week 9 (07/11/2016 – 07/15/2016)
+***
+
 ## 07/08/2016 
 * sklearn decision tree -- doesn't have that many features --> look into https://pypi.python.org/pypi/DecisionTree
 * To download:
@@ -32,7 +38,7 @@ pip install https://pypi.python.org/packages/a1/22/fabc080239e5ecc3ca9370c9dc417
 * For next time: find the attribute of each tree -- accumulate that info to create the heat map --- don't try to rebuild the model -- just extract feature_importances_
 
 ***
-### Week 7 (07/05/2016 – 07/08/2016)
+### Week 8 (07/05/2016 – 07/08/2016)
 ***
 
 ## 07/01/2016 
@@ -78,7 +84,7 @@ pip install https://pypi.python.org/packages/a1/22/fabc080239e5ecc3ca9370c9dc417
 * Worked on "Model 1 - with everything" in jupyter --- creates a model of the decision tree using "160627 List of Codes.txt" and "160627 List of Binaries.txt" 
 
 ***
-### Week 6 (06/27/2016 – 07/01/2016)
+### Week 7 (06/27/2016 – 07/01/2016)
 ***
 
 ## 06/24/2016 
