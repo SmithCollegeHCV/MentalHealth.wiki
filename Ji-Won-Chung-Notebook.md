@@ -1,6 +1,14 @@
 ## 07/12/2016
+* Finished "Complied" on jupyter notebook 
+* Key thing to note: df.drop() allows you to delete rows based on index, argument/parameter <axis = 1> indicates that it is a column, not a row 
+* Key thing to note: need to reset index using df.reset_index() for consistency 
+* Key thing to note: use df.to_excel to write dataframes to excel, remember to do the following: 
+    writer = pd.ExcelWriter(filename, engine='xlsxwriter')
+    table.to_excel(writer, sheet_name='Sheet1')
+    writer.save()
 * Key thing to note: using enumerate() for for loops allows you to index the index of the forloops and the List you are looping through; but it is a forloop in a (idx, element) format 
-* key thing to note: use df.ix[] to access rows, or specific cells 
+* Key thing to note: use df.ix[] to access rows, or specific cells 
+* Reminder: Need to finish commenting & user input in a while loop might be nice 
 
 ## 07/11/2016
 * Started creating "Compiled" on jupyter notebook -- file that organizes all the python programs: "DSM Redundancy Eliminator.py", "160603 Remove Or.py", & "160603 Duplicate Or.py" 
