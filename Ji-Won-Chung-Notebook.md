@@ -1,4 +1,9 @@
-07/11/2016
+## 07/11/2016
+* Started creating "Compiled" on jupyter notebook -- file that organizes all the python programs: "DSM Redundancy Eliminator.py", "160603 Remove Or.py", & "160603 Duplicate Or.py" 
+* Key thing to note: in order to change indexing use : "chap_df.index +=1 " 
+* Key thing to note: can access an index with .index 
+* Key thing to note: numpy unique -- same as R unique 
+* Key thing to note: dataframe of a list does not make one cell, makes each element in the list into a row in df
 
 ***
 ### Week 9 (07/11/2016 – 07/15/2016)
