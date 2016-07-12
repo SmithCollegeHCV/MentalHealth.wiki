@@ -16,6 +16,7 @@
 * Key thing to note: can access an index with .index 
 * Key thing to note: numpy unique -- same as R unique 
 * Key thing to note: dataframe of a list does not make one cell, makes each element in the list into a row in df
+* Went to Introduction to Python / Introduction to R @UMASS
 
 ***
 ### Week 9 (07/11/2016 – 07/15/2016)
