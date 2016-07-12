@@ -1,3 +1,6 @@
+## 07/12/2016
+* Key thing to note: using enumerate() for for loops allows you to index the index of the forloops and the List you are looping through; but it is a forloop in a (idx, element) format 
+
 ## 07/11/2016
 * Started creating "Compiled" on jupyter notebook -- file that organizes all the python programs: "DSM Redundancy Eliminator.py", "160603 Remove Or.py", & "160603 Duplicate Or.py" 
 * Key thing to note: in order to change indexing use : "chap_df.index +=1 " 
