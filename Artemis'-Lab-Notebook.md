@@ -1,3 +1,15 @@
+**Thursday, July 14, 2016**
+
+***
+**Wednesday, July 13, 2016**
+Today we had the WPI visit.
+***
+**Tuesday, July 12, 2016**
+I started trying to work on the pipeline from assuming we have the categories correctly identified. This proved challenging, because Isha and JiWon were busy so I only was able to start working from my end of the pipeline, which is the end point. So, I had to work backwards so to speak. 
+***
+**Monday, July 11, 2016**
+Having a somewhat complete file, I tested it out by uploading it to Qualtrics. From there, I went through and figured out what adjustments needed to be made, and changed what I needed to in order for the survey to look the way I wanted it to. This included making sections bold and italics, indents, etc.
+***
 **Friday, July 8, 2016**
 From home, I continued working on the survey. I studied the text formatting as much as possible, and made a text file that hopefully will translate into a formatted survey. I could not find how to make certain text italics or bold, but hopefully everything else will have been taken care of. Since I was at home, I was not able to actually test the file I created, so I will wait until Monday to see how it holds up.
 ***
