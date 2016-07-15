@@ -1,3 +1,9 @@
+## 07/14/2016 
+* Worked on VAST Challenge with Alice & Submitted 
+
+## 07/13/2016
+* Commented "Compiled" and added to github 
+
 ## 07/12/2016
 * Finished "Complied" on jupyter notebook 
 * Key thing to note: df.drop() allows you to delete rows based on index, argument/parameter <axis = 1> indicates that it is a column, not a row 
