@@ -1,6 +1,7 @@
 ## 07/18/2016
 * Updated "Model 2 - without prereq, duration, onset" on Jupyter Notebook:
-* Now writes tree data onto json file 
+* Now writes tree data onto json file used: 
+https://github.com/pierriko/gladys/blob/master/tools/dot_to_json.py 
 * Tree data no longer has "values" and "\\n" 
 * Dictionary of tree nodes has "class", "criteria", "samples", "gini", and "id" 
 * Key thing to note: Use JSON library to read JSON files. config = json.loads(open(jsonfilename).read()) 
