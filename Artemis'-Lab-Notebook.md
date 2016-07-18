@@ -1,5 +1,8 @@
+**Friday, July 15, 2016**
+Finally, Isha, Ji Won and I were able to meet and discuss the pipeline of the project. It took quite a bit of time to explain what exactly needed to be done, and what each side of the pipeline was producing, especially because Ji Won said she could not understand the tree output. We then brainstormed what we needed to do and how to do it.
+***
 **Thursday, July 14, 2016**
-
+Today, Isha was not in lab, so we were unable to have the meeting we had planed on having. Ji Won was working on a different project, so I did my best to keep working on the pipeline, and cleared up exactly what information I need, and in what format. I did not have access to the data that Ji Won and Isha would produce, so I couldn't figure out how to get from A to B.
 ***
 **Wednesday, July 13, 2016**
 Today we had the WPI visit.
