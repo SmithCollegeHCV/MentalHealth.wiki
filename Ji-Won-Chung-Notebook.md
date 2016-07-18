@@ -1,3 +1,22 @@
+## 07/18/2016
+* Updated "Model 2 - without prereq, duration, onset" on Jupyter Notebook:
+* Now writes tree data onto json file 
+* Tree data no longer has "values" and "\\n" 
+* Dictionary of tree nodes has "class", "criteria", "samples", "gini", and "id" 
+* Key thing to note: Use JSON library to read JSON files. config = json.loads(open(jsonfilename).read()) 
+* Key thing to note: json.load vs json.loads -- loads is for string data 
+* Key thing to note: dictionary.pop("key", None) deletes the key and its associated values 
+* Key thing to note: "config" is a dictionary -- access config.keys() to find nodes of tree
+* Reminder: Need to change 'X' & 'Y' reading of "Model 2 - without prereq, duration, onset" to generalize with Isha's pivot data after R 
+
+
+***
+### Week 10 (07/18/2016 – 07/22/2016)
+***
+
+## 07/15/2016 
+* Talked about tree data format with Artemis and Isha 
+
 ## 07/14/2016 
 * Worked on VAST Challenge with Alice & Submitted 
 
