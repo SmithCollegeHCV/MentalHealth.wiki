@@ -1,8 +1,10 @@
 ## 07/19/2016
 * Updated "Model 2 - without prereq, duration, onset-Copy2":
 * Now can intake Isha's files after R automatically without converting information to text files 
+* Allows user input to insert and change names
 * Key thing to note: dataframe[ [ columnName ] ] -- can extract the column 
 * Key thing to note: can take multiple series of columns by extracting column names using list(dataframe.columns.values)[:] and inserting in same format as above  
+
 
 ## 07/18/2016
 * Updated "Model 2 - without prereq, duration, onset" on Jupyter Notebook:
