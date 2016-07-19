@@ -4,7 +4,7 @@
 * Allows user input to insert and change names
 * Key thing to note: dataframe[ [ columnName ] ] -- can extract the column 
 * Key thing to note: can take multiple series of columns by extracting column names using list(dataframe.columns.values)[:] and inserting in same format as above  
-
+* Talk on dplyr and web-scraping in R @ UMASS
 
 ## 07/18/2016
 * Updated "Model 2 - without prereq, duration, onset" on Jupyter Notebook:
@@ -43,6 +43,7 @@ https://github.com/pierriko/gladys/blob/master/tools/dot_to_json.py
 * Key thing to note: using enumerate() for for loops allows you to index the index of the forloops and the List you are looping through; but it is a forloop in a (idx, element) format 
 * Key thing to note: use df.ix[] to access rows, or specific cells 
 * Reminder: Need to finish commenting & user input in a while loop might be nice 
+* Talk on Intro to R @UMASS
 
 ## 07/11/2016
 * Started creating "Compiled" on jupyter notebook -- file that organizes all the python programs: "DSM Redundancy Eliminator.py", "160603 Remove Or.py", & "160603 Duplicate Or.py" 
