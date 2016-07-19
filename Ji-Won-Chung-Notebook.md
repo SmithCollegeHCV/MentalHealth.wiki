@@ -1,5 +1,5 @@
 ## 07/19/2016
-* Updated "Model 2 - without prereq, duration, onset-Copy2":
+* Updated "Model 2 - without prereq, duration, onset-Copy2" -- Renamed "Tree to JSON":
 * Now can intake Isha's files after R automatically without converting information to text files 
 * Allows user input to insert and change names
 * Key thing to note: dataframe[ [ columnName ] ] -- can extract the column 
