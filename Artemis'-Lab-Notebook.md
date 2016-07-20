@@ -1,3 +1,9 @@
+**Tuesday, July 19, 2016**
+Since I had the tree traversal working, I then began work to implement the visualization. However, this proved very difficult today because Ji Won, who is making the tree output, had lost some information from the tree, namely the right and left children, which is what my code so far is based on. Furthermore, the old file that did contain this information, did not contain the other information I needed for the visualization. So, I could only think about the problem conceptually until she was able to solve this. 
+***
+**Monday, July 18, 2016**
+Today, I started working on reimplementing my d3 html to use the json tree format. Unfortunately, this basically will change everything about how I previously had the webpage working, from the tree traversal to the visualization. I do know how the outcome should eventually look, and I do have some background in d3 from my previous attempt. So, hopefully, this will help me in redoing the webpage. I started with just getting the tree to traverse through when yes/no is clicked, and was able to complete this by the end of the day.
+***
 **Friday, July 15, 2016**
 Finally, Isha, Ji Won and I were able to meet and discuss the pipeline of the project. It took quite a bit of time to explain what exactly needed to be done, and what each side of the pipeline was producing, especially because Ji Won said she could not understand the tree output. We then brainstormed what we needed to do and how to do it.
 ***
