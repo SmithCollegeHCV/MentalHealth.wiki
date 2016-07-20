@@ -1,12 +1,11 @@
 **Tuesday , July 15**
 
 - Modified the Pivoting Code in R so the Column with the Codes had both codes and Chapters. ( eg: F60_16 )
-
+- Finished Intermediate Python for Data Science in DataCamp 
 
 **Monday , July 15**
 
 - Tried to help Ji Won
-- Finished Intermediate Python for Data Science in DataCamp 
 
 **Friday , July 15**
 
