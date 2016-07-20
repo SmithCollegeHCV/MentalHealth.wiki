@@ -1,7 +1,27 @@
+**Tuesday , July 15**
+
+- Modified the Pivoting Code in R so the Column with the Codes had both codes and Chapters. ( eg: F60_16 )
+
+
+**Monday , July 15**
+
+- Tried to help Ji Won
+- Finished Intermediate Python for Data Science in DataCamp 
+
+**Friday , July 15**
+
+- Discussed about how to take about tree output into the format thats compatible with Artemis's program 
+
+
+**Wednesday , July 13**
+
+- Got all the Pivoting scripts up to Github
+- Brainstromed with the lab for the VAST Challenge
+
+
 **Tuesday , July 12**
 
 -  Compiled all the R code of the models I had tried on the DSM data (like the trees and  and clustering etc) into clean scripts with annotations and steps
--  Working on getting it all of uploaded to GitHub
 -  Attended the Data Science Workshop in UMass
 
 
