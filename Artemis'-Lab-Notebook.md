@@ -1,3 +1,9 @@
+**Thursday, July 21, 2016**
+This morning I was able to make a valid json file with the headers and codes that will hopefully help with the visualization. In the afternoon, I then worked on implementing this into the new code I am writing, and start the visualization process. 
+***
+**Wednesday, July 20, 2016**
+Continuing the busy week, I worked on converting the information from the csv of pivoted information into a json. I did this using python, which took me a while because I have not used it in ages and I had to remind myself of some things. By the end of the day, I realized that using built in json functions was not working out for me, since I wanted multiple jsons in one file, so instead I decided to write in the formatting manually. I also attempted to help JiWon with her trying to get the tree to work, and I told her I thought the easiest way to do this would be through a relatively simple recursive call, that could even be built off the first code she found. However, since I was busy with the rest of what I was doing, I was unable to help her implement it.
+***
 **Tuesday, July 19, 2016**
 Since I had the tree traversal working, I then began work to implement the visualization. However, this proved very difficult today because Ji Won, who is making the tree output, had lost some information from the tree, namely the right and left children, which is what my code so far is based on. Furthermore, the old file that did contain this information, did not contain the other information I needed for the visualization. So, I could only think about the problem conceptually until she was able to solve this. 
 ***
