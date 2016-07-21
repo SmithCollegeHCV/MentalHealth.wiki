@@ -1,3 +1,7 @@
+## 07/20/2016
+* Commented "DSM-V Reordered.py" (web-scraping file) -- for some reason doesn't work in jupyter 
+* Worked on "Tree to JSON" -- tried inserting L, R info
+
 ## 07/19/2016
 * Updated "Model 2 - without prereq, duration, onset-Copy2" -- Renamed "Tree to JSON":
 * Now can intake Isha's files after R automatically without converting information to text files 
