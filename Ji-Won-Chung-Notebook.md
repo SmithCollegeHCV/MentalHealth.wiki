@@ -1,6 +1,15 @@
+## 07/21/2016
+* "DSM-V Reordered.py"  -- debugged & removed all unicode 
+* Worked on heatmap files "HeatMap - tree variation.py" (== "HeatMap Creator, varying number of trees.ipynb" and 
+"HeatMap Creator, varying number of featues.py":
+* heatmap programs can now take in data from Isha's program automatically 
+* Key thing to note: the "categoriesList" section might need to be updated, depending on the data 
+* Key thing to note: titles may not be appropriate
+* Reminder: Need to update documentation 
+
 ## 07/20/2016
 * Commented "DSM-V Reordered.py" (web-scraping file) -- for some reason doesn't work in jupyter 
-* Worked on "Tree to JSON" -- tried inserting L, R info
+* Worked on "Tree to JSON" -- tried inserting Left, Right info
 
 ## 07/19/2016
 * Updated "Model 2 - without prereq, duration, onset-Copy2" -- Renamed "Tree to JSON":
