@@ -3,6 +3,7 @@
 * Worked on heatmap files "HeatMap - tree variation.py" (== "HeatMap Creator, varying number of trees.ipynb" and 
 "HeatMap Creator, varying number of featues.py":
 * heatmap programs can now take in data from Isha's program automatically 
+* Updated "Tree to JSON.ipynb" : using .strip() / taking out unnecessary info 
 * Key thing to note: the "categoriesList" section might need to be updated, depending on the data 
 * Key thing to note: titles may not be appropriate
 * Reminder: Need to update documentation 
