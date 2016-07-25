@@ -1,3 +1,9 @@
+**Monday, July 25, 2016**
+
+***
+**Friday, July 22, 2016**
+I realized that I was missing information that would be necessary to implement the bubble formatted visualization, so I spent the day today collecting and formatting this information. I was able to add some of it to the json file I was previously working with, and began playing with it.
+***
 **Thursday, July 21, 2016**
 This morning I was able to make a valid json file with the headers and codes that will hopefully help with the visualization. In the afternoon, I then worked on implementing this into the new code I am writing, and start the visualization process. After implementing the preliminary set up of what I had before, I met with Jordan to talk about what the final visualization will look like. We changed directions to a bubble format, and so I began to preliminarily outline what that will look like.
 ***
