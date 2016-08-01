@@ -1,5 +1,8 @@
-**Monday, July 25, 2016**
-
+**Monday, August 1, 2016**
+Today I continued to work on the SURF completion requirements. Most prominently, I worked on the abstract for the 2016 Women in Science periodical, which is the most important piece of writing I will need to do.
+***
+**Week 10**
+This week, I worked on formatting more of the information I needed, specifically connecting each code to its corresponding full name diagnosis. I had some trouble importing the information, because python was having trouble reading it. Once I figured this out, I continued to work on implementing the visualization, but before I was able to make much progress on this, I got stuck fixing some small bugs I previously had (some of which created other problems that progressed into not-so-small bugs). Finally, at the end of the week, I worked on the essays and follow-ups I have to complete for SURF.
 ***
 **Friday, July 22, 2016**
 I realized that I was missing information that would be necessary to implement the bubble formatted visualization, so I spent the day today collecting and formatting this information. I was able to add some of it to the json file I was previously working with, and began playing with it.
