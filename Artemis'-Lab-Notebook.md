@@ -1,5 +1,5 @@
 **Tuesday, August 2, 2016**
-Sam finished and sent me the tree format that will be used (once all the data comes in), so I was able to continue working on the application. 
+Sam finished and sent me the tree format that will be used (once all the data comes in), so I was able to continue working on the application. When I went to add the entire list of diagnoses to the name-code combination, I stumbled upon a bunch of problems involving the fact that one of the files was importing as unicode instead of ascii. For some reason, the code would not run on my computer, but worked fine on Sam's computer. So, after running the code on her computer, I used that output as my file.
 ***
 **Monday, August 1, 2016**
 Today I continued to work on the SURF completion requirements. Most prominently, I worked on the abstract for the 2016 Women in Science periodical, which is the most important piece of writing I will need to do.
