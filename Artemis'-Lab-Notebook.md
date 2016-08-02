@@ -1,3 +1,6 @@
+**Tuesday, August 2, 2016**
+Sam finished and sent me the tree format that will be used (once all the data comes in), so I was able to continue working on the application. 
+***
 **Monday, August 1, 2016**
 Today I continued to work on the SURF completion requirements. Most prominently, I worked on the abstract for the 2016 Women in Science periodical, which is the most important piece of writing I will need to do.
 ***
