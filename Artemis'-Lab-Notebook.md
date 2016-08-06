@@ -1,3 +1,12 @@
+**Friday, August 5, 2016**
+I continued working on the visualization today. I added the text of the codeName to each circle. I then made it so that all of the circles are clickable, and when clicked on, they grow in size and change the text to display the symptom categories required for each. I tried to make it so that the circles would move to the foreground when clicked on, but this proved difficult. (You need to redraw all the elements, and draw this element last. I was unable to complete this feature.
+***
+**Thursday, August 4, 2016**
+Today, I decided to change up the format of the visualization (at least for now) in order to avoid the problem I faced yesterday. Instead of organizing circles within circles, I decided to just put columns corresponding to each chapter. By the end of the day, I had circles that corresponded to the different diagnoses, all organized by chapter.
+***
+**Wednesday, August 3, 2016**
+Going over the "Zoomable Circle Packing" demo (https://bl.ocks.org/mbostock/7607535) I am basing the visualization on, I noticed that there were a few differences between the json I was using to create the objects, and the one the demo used. Most notable, the demo had all of the circles as subsets of others. The main challenge with this would be the chapters, as the elements are not organized according to this information. I thus tried to alter my json to organize the information in the same way, but this proved difficult, especially because the code wouldn't even run on my machine.
+***
 **Tuesday, August 2, 2016**
 Sam finished and sent me the tree format that will be used (once all the data comes in), so I was able to continue working on the application. When I went to add the entire list of diagnoses to the name-code combination, I stumbled upon a bunch of problems involving the fact that one of the files was importing as unicode instead of ascii. For some reason, the code would not run on my computer, but worked fine on Sam's computer. So, after running the code on her computer, I used that output as my file. Going back to the new tree format, I uploaded and implemented it to produce the questions, and I also fixed the log of symptoms.
 ***
