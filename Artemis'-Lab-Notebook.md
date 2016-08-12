@@ -1,3 +1,6 @@
+**Week 12**
+This week, I finalized some aspects of the visualization-- for example, I made it so that you can click and "expand" to have multiple diagnostic circles open at a time to aid in comparing two diagnoses. I also worked on the SURF essays I needed to complete, especially the abstract. Finally, I added necessary documentation to the files, as well as a description of what my next steps would be if I had more time. I then uploaded the completed files to github for future use.
+***
 **Friday, August 5, 2016**
 I continued working on the visualization today. I added the text of the codeName to each circle. I then made it so that all of the circles are clickable, and when clicked on, they grow in size and change the text to display the symptom categories required for each. I tried to make it so that the circles would move to the foreground when clicked on, but this proved difficult. (You need to redraw all the elements, and draw this element last. I was unable to complete this feature.
 ***
