@@ -1,3 +1,6 @@
+# Goals for the Week of 5/30
+(TBD)
+
 # Fri 5/26
 - Talked to Morganne
 - Began adding duration to individual symptoms
