@@ -7,7 +7,9 @@
 - Finish bipolar specifiers
 
 ### End
-- 
+- Worked on bipolar specifiers; a few questions to ask Morganne/Jordan:
+* is specifier on the episode put in specifier tab?
+* severity? severities for episode & anxious distress are so different. specify severity for each present episode?
 
 ## Fri 5/26
 - Talked to Morganne
