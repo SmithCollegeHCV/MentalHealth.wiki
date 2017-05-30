@@ -1,5 +1,13 @@
 # Goals for the Week of 5/30
-(TBD)
+- Finish adding duration to individual symptoms
+- 
+
+## Tue 5/30
+### Goals
+- Finish adding duration to individual symptoms
+
+### End
+- 
 
 ## Fri 5/26
 - Talked to Morganne
