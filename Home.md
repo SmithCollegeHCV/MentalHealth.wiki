@@ -1,6 +1,7 @@
 Use this space to keep track of your progress!
 
 * [[Kelly's Lab Notebook]]
+* [[Maggie's Lab Notebook]]
 
 ## Archived Lab Notebooks from 2016
 * [[Ji Won Chung Notebook]]
