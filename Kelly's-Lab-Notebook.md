@@ -5,7 +5,7 @@
 ## Wed 5/31
 ### Goals
 - Clarify bipolar specifiers
-- Finish symptoms/evidence lines 365-728
+- Finish symptoms/evidence lines 365-465
 
 
 
