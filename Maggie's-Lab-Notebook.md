@@ -1,3 +1,8 @@
+## Wednesday 5/31/17
+### Accomplished
+* Muddle through about 100 of the first entries in "DSM Symptoms" table
+* Work on distinguishing "specifiers" until project decision to disregard any specifiers without their own codes  
+  
 ## Tuesday 5/30/17
 ### Accomplished
 * Look through APA articles to determine most inclusive age range for phrases "developmental period", "early developmental period", and "school age."
