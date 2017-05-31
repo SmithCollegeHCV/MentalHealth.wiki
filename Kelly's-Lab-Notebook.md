@@ -7,7 +7,9 @@
 - Clarify bipolar specifiers
 - Finish symptoms/evidence lines 365-465
 
-
+### End
+- Decided to give up on bipolar specifiers for now
+- Did some symptoms/evidence lines 365-437, asked for clarification on some in that range
 
 ## Tue 5/30
 ### Goals
