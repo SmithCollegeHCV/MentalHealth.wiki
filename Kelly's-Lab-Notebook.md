@@ -2,6 +2,13 @@
 - Fill in new DSM symptoms table
 - Figure out why my Chrome browser won't load the last few columns of csv
 
+## Wed 5/31
+### Goals
+- Clarify bipolar specifiers
+- Finish symptoms/evidence lines 365-728
+
+
+
 ## Tue 5/30
 ### Goals
 - Finish bipolar specifiers
