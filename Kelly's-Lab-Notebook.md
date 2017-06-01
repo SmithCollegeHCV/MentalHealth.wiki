@@ -8,7 +8,8 @@
 - Start revising paper for submission
 
 ### End
-
+- Finished symptoms/evidence
+- Started depressive disorder specifiers
 
 ## Wed 5/31
 ### Goals
