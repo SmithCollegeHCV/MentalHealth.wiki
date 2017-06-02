@@ -1,7 +1,7 @@
 ## Thursday 06/01/17
 ### Accomplished  
 * Continue working through "DSM Symptoms" data, adding structural information about diagnostic criteria and evidence. Most notably piecing together AD/HD and peeling apart the symptom rows in that diagnosis with multiple codes (done by encoding some symptoms as required absent with a "*NOT*" added to the beginning of symptom description).  
-###To Do  
+### To Do  
 * Work through the table of codes involving substance abuse in chapter 2, including the addition and organization of 10 symptom rows for each of the 27 diagnoses.
 
 ## Wednesday 05/31/17
