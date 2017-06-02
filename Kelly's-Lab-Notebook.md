@@ -7,7 +7,8 @@
 - Finish specifiers for bipolar and depressive disorders
 
 ### End
--
+- Finish specifiers for bipolar disorder (Yue did depressive disorder specifiers)
+- Filled in gaps in table; need to finish fixing codes for Bipolar I disorders
 
 ## Thu 6/1
 ### Goals
