@@ -1,9 +1,15 @@
-## Wednesday 5/31/17
+## Thursday 06/01/17
+### Accomplished  
+* Continue working through "DSM Symptoms" data, adding structural information about diagnostic criteria and evidence. Most notably piecing together AD/HD and peeling apart the symptom rows in that diagnosis with multiple codes (done by encoding some symptoms as required absent with a "*NOT*" added to the beginning of symptom description).  
+###To Do  
+* Work through the table of codes involving substance abuse in chapter 2, including the addition and organization of 10 symptom rows for each of the 27 diagnoses.
+
+## Wednesday 05/31/17
 ### Accomplished
 * Muddle through about 100 of the first entries in "DSM Symptoms" table
 * Work on distinguishing "specifiers" until project decision to disregard any specifiers without their own codes  
   
-## Tuesday 5/30/17
+## Tuesday 05/30/17
 ### Accomplished
 * Look through APA articles to determine most inclusive age range for phrases "developmental period", "early developmental period", and "school age."
 * Finish reviewing first 40 entries in "data with duration by symptom, ageAtOnset min/max" table to make sure duration refers to diagnostic criteria, not prevalence description.
