@@ -2,10 +2,17 @@
 - Fill in new DSM symptoms table
 - Figure out why my Chrome browser won't load the last few columns of csv
 
+## Fri 6/2
+### Goals
+- Finish specifiers for bipolar and depressive disorders
+
+### End
+-
+
 ## Thu 6/1
 ### Goals
 - Finish symptoms/evidence
-- Start revising paper for submission
+- Start revising SDS235 final paper for submission
 
 ### End
 - Finished symptoms/evidence
