@@ -1,9 +1,11 @@
 # Goals for the Week of 6/5
+- Standardize format of old DSM Symptoms table
 - Reorganize table into long/skinny format
 - Figure out what new interface will look like
 
 ## Mon 6/5
 ### Goals
+- Standardize format of old DSM Symptoms table
 - Reorganize table into long/skinny format
 
 ### End
