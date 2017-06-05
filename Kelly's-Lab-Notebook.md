@@ -9,7 +9,8 @@
 - Reorganize table into long/skinny format
 
 ### End
-
+- Copied over some codes and names into updated DSM table
+- Added some new specifiers to specifiers tab in old DSM Symptoms table
 
 # Goals for the Week of 5/30
 - Fill in new DSM symptoms table
