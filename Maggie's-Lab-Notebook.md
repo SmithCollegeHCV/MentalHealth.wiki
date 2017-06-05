@@ -1,3 +1,11 @@
+## Monday 06/05/17  
+### Accomplished  
+* Discuss and decide how to rearrange our newly completed symptom data into a skinnier, more efficient format. Draw all over the white board trying to explain our ideas to each other.  
+* Undertake the arrangement of our new node file, with a row for every detail of interest (symptom, evidence, code, diagnosis name).  
+* Complete 103 rows of 800-row assigned share. Slow going, but not boring.  
+### To Do  
+* The rest of my 800-row assignment.  
+
 ## Friday 06/02/17  
 ### Accomplished  
 * Finish symptoms, evidence, duration, min/max onset for my section of symptoms and review the rest of the table to make sure information is uniform and accurate.
