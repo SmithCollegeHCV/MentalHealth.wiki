@@ -1,3 +1,14 @@
+# Goals for the Week of 6/5
+- Standardize format of symptoms/evidence in DSM Symptoms table
+- Figure out what new interface will look like
+
+## Mon 6/5
+### Goals
+- Standardize format of symptoms/evidence in DSM Symptoms table
+
+### End
+
+
 # Goals for the Week of 5/30
 - Fill in new DSM symptoms table
 - Figure out why my Chrome browser won't load the last few columns of csv
