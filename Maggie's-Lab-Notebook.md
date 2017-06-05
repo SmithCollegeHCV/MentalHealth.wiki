@@ -2,6 +2,7 @@
 ### Accomplished  
 * Finish symptoms, evidence, duration, min/max onset for my section of symptoms and review the rest of the table to make sure information is uniform and accurate.
 * Read "The Conceptual Development of DSM-V" paper for a deeper understanding of our project's source material.
+> Excellent - are you finding it helpful?
 
 ## Thursday 06/01/17
 ### Accomplished  
