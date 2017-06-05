@@ -1,3 +1,8 @@
+## Friday 06/02/17  
+### Accomplished  
+* Finish symptoms, evidence, duration, min/max onset for my section of symptoms and review the rest of the table to make sure information is uniform and accurate.
+* Read "The Conceptual Development of DSM-V" paper for a deeper understanding of our project's source material.
+
 ## Thursday 06/01/17
 ### Accomplished  
 * Continue working through "DSM Symptoms" data, adding structural information about diagnostic criteria and evidence. Most notably piecing together AD/HD and peeling apart the symptom rows in that diagnosis with multiple codes (done by encoding some symptoms as required absent with a "*NOT*" added to the beginning of symptom description).  
