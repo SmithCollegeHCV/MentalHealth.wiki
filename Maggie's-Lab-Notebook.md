@@ -10,7 +10,8 @@
 ### Accomplished  
 * Finish symptoms, evidence, duration, min/max onset for my section of symptoms and review the rest of the table to make sure information is uniform and accurate.
 * Read "The Conceptual Development of DSM-V" paper for a deeper understanding of our project's source material.
-> Excellent - are you finding it helpful?
+> Excellent - are you finding it helpful?  
+It was an interesting read in light of the work we've been doing. It's good to be reminded that the book that may feel like a corn maze when we are trying to puzzle through it was in fact written with intention and expertise. I like having a better idea WHY the DSM can be so confusing.
 
 ## Thursday 06/01/17
 ### Accomplished  
