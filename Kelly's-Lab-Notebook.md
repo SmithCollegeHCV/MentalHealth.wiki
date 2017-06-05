@@ -9,6 +9,7 @@
 ### End
 - Finish specifiers for bipolar disorder (Yue did depressive disorder specifiers)
 - Filled in gaps in table; need to finish fixing codes for Bipolar I disorders
+> You definitely got one of the harder chapters! Don't stress too much about getting it exactly right this time around (the authors of the DSM aren't even convinced they got it right!) - if you need to make simplifying assumptions, that's fine - just note them here.
 
 ## Thu 6/1
 ### Goals
