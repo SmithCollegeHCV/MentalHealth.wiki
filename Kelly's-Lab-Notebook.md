@@ -9,7 +9,10 @@
 - Attach chapters to each diagnosis
 
 ### End
--
+- Finished copying names and codes into new table
+- Attached chapters to each diagnosis
+- Copied and pasted about 100 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
+- Corrected some duplicates
 
 ## Mon 6/5
 ### Goals
