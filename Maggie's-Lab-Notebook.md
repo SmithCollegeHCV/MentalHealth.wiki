@@ -1,3 +1,10 @@
+## Tuesday 06/06/17
+### Accomplished  
+* Complete 125 more rows on the "DSM Symptoms" file, creating a more concise representation in the "Dataset" tab of the "DSM_updated" file.  
+* Realize that part of our organization of the old file led to unnecessary duplicates in the latter file. Sleuth around for twins and eliminate them, taking care not to cut off any entries in the "Relationships" tab of "DSM_updated". Come to the consensus that this should be done after all the entries are complete to lessen the hassle.  
+### To Do  
+* The rest of my 800-row assignment.  
+  
 ## Monday 06/05/17  
 ### Accomplished  
 * Discuss and decide how to rearrange our newly completed symptom data into a skinnier, more efficient format. Draw all over the white board trying to explain our ideas to each other.  
