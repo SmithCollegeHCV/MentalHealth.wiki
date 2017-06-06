@@ -3,6 +3,14 @@
 - Reorganize table into long/skinny format
 - Figure out what new interface will look like
 
+## Tue 6/6
+### Goals
+- Finish copying names and codes into new table
+- Attach chapters to each diagnosis
+
+### End
+-
+
 ## Mon 6/5
 ### Goals
 - Standardize format of old DSM Symptoms table
