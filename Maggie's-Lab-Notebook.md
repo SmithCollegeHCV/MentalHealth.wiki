@@ -1,4 +1,10 @@
-## Tuesday 06/06/17
+## Wednesday 06/07/17  
+### Accomplished  
+* Successfully transfer 385 rows of the "DSM Symptoms" file information onto the "Dataset" tab of the "DSM_updated" file. Puzzle at the marked improvement in pace.  
+### To Do  
+* Only a couple hundred lines left in my 800-row assignment!  
+  
+## Tuesday 06/06/17  
 ### Accomplished  
 * Complete 125 more rows on the "DSM Symptoms" file, creating a more concise representation in the "Dataset" tab of the "DSM_updated" file.  
 * Realize that part of our organization of the old file led to unnecessary duplicates in the latter file. Sleuth around for twins and eliminate them, taking care not to cut off any entries in the "Relationships" tab of "DSM_updated". Come to the consensus that this should be done after all the entries are complete to lessen the hassle.  
