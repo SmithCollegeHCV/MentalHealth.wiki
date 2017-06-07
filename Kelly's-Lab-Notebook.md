@@ -3,6 +3,13 @@
 - Reorganize table into long/skinny format
 - Figure out what new interface will look like
 
+## Wed 6/7
+### Goal
+- 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
+
+### End
+-
+
 ## Tue 6/6
 ### Goals
 - Finish copying names and codes into new table
@@ -28,7 +35,7 @@
 - Figure out why my Chrome browser won't load the last few columns of csv
 
 ## Fri 6/2
-### Goals
+### Goal
 - Finish specifiers for bipolar and depressive disorders
 
 ### End
@@ -55,7 +62,7 @@
 - Did some symptoms/evidence lines 365-437, asked for clarification on some in that range
 
 ## Tue 5/30
-### Goals
+### Goal
 - Finish bipolar specifiers
 
 ### End
