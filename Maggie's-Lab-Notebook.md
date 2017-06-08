@@ -1,3 +1,9 @@
+## Thursday 06/08/17  
+### Accomplished  
+* Wrestle with the organization of naming of sibling substance-related diagnoses, such as the twelve codes associated with all the slight variations on stimulant intoxication. Repeat with all illicit substances.  
+* Have a couple of custody battles over which diagnoses belong in whose sections. (not really battles, but it was confusing)  
+* Complete 120 more rows.  
+  
 ## Wednesday 06/07/17  
 ### Accomplished  
 * Successfully transfer 385 rows of the "DSM Symptoms" file information onto the "Dataset" tab of the "DSM_updated" file. Puzzle at the marked improvement in pace.  
