@@ -3,12 +3,21 @@
 - Reorganize table into long/skinny format
 - Figure out what new interface will look like
 
-## Wed 6/7
+## Fri 6/9
+### Goal
+- Finish DSM_updated table
+- fix the substance name formats
+- in infos, change number of symptoms required for ch 16 substance disorders
+
+### End
+- 
+
+## Thu 6/8
 ### Goal
 - 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
 ### End
--
+- Did about 300 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
 ## Wed 6/7
 ### Goal
