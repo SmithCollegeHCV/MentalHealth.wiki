@@ -8,6 +8,13 @@
 - 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
 ### End
+-
+
+## Wed 6/7
+### Goal
+- 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
+
+### End
 - Did about 250 rows
 
 ## Tue 6/6
