@@ -1,7 +1,7 @@
 # Goals for the Week of 6/12
 - Finish & check over new format of DSM data tables
 - Convert tables to JSON
-- 
+- Finish & submit VIS paper
 
 ## Mon 6/12
 ### Goals
@@ -9,6 +9,7 @@
 - Fix evidences/symptoms for new withdrawal and tolerance
 - Add category for new withdrawal and tolerance
 - Help with table --> JSON code?
+- Figure out correct format of DSM citation
 
 ### End
 - Made criteria a and b qualifier for a. substances
