@@ -15,7 +15,10 @@
 - Made criteria a and b qualifier for a. substances
 - Fixed evidences/symptoms for new withdrawal and tolerance
 - Added categories for new withdrawal and tolerance
-- 
+- Inserted citation into paper on sharelatex
+- Edited paper draft
+- Sketched out some ideas for interface - probably need to interview Morganne about workflow and get a closer look at the assessments they already have to fill out
+- Started exploring nltk
 
 # Goals for the Week of 6/5
 - Standardize format of old DSM Symptoms table
