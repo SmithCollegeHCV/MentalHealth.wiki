@@ -1,3 +1,13 @@
+## Monday 06/08/17  
+### Accomplished  
+* Correct the duplicates in my section, including rearranging the connections in the Relationship tab to accomodate the deletions.  
+* Begin wading into the breakdown of the DSM contents directly, getting a feel for symptom similarity across chapters and how the authors chose to handle the overlaps they knew about.  
+  
+## Friday 06/07/17  
+### Accomplished  
+* The last of my 800 rows.  
+* Proofread to catch all the duplicates in my section.  
+
 ## Thursday 06/08/17  
 ### Accomplished  
 * Wrestle with the organization of naming of sibling substance-related diagnoses, such as the twelve codes associated with all the slight variations on stimulant intoxication. Repeat with all illicit substances.  
