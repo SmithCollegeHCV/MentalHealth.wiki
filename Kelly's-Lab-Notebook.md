@@ -1,16 +1,37 @@
+# Goals for the Week of 6/12
+- Finish & check over new format of DSM data tables
+- Convert tables to JSON
+- 
+
+## Mon 6/12
+### Goals
+- Make criteria a and b qualifier for a. substances
+- Fix evidences/symptoms for new withdrawal and tolerance
+- Add category for new withdrawal and tolerance
+- Help with table --> JSON code?
+
+### End
+- Made criteria a and b qualifier for a. substances
+- Fixed evidences/symptoms for new withdrawal and tolerance
+- Added categories for new withdrawal and tolerance
+- 
+
 # Goals for the Week of 6/5
 - Standardize format of old DSM Symptoms table
 - Reorganize table into long/skinny format
 - Figure out what new interface will look like
 
 ## Fri 6/9
-### Goal
+### Goals
 - Finish DSM_updated table
-- fix the substance name formats
-- in infos, change number of symptoms required for ch 16 substance disorders
+- Fix the substance name formats
+- In infos, change number of symptoms required for ch 16 substance disorders
 
 ### End
-- 
+- Fixed substance name formats
+- Changed number of symptoms required for ch 16 substance disorders
+- Started to fix withdrawal/tolerance
+- Had team meeting with Jordan about project's direction
 
 ## Thu 6/8
 ### Goal
