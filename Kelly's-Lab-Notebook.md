@@ -3,6 +3,12 @@
 - Convert tables to JSON
 - Finish & submit VIS paper
 
+## Tue 6/13
+### Goals
+- Learn nltk
+
+### End
+
 ## Mon 6/12
 ### Goals
 - Make criteria a and b qualifier for a. substances
