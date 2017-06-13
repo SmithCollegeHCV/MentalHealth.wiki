@@ -1,3 +1,12 @@
+## Tuesday 06/13/17  
+### Accomplished  
+* Draw up a couple of interface format ideas, one based on Morganne's suggestions of a straightforward design asking one thing at a time, the other closer to a WebMD format.  
+* Jot down pros and cons for both ideas, and some possible variations that might address different issues.  
+* Share my rough ideas with teammates.  
+### To Do  
+* Look over the document Jordan posted with clinician questions to help hone my ideas.  
+* Share and discuss my outlines more fully with my lab mates.  
+  
 ## Monday 06/12/17  
 ### Accomplished  
 * Correct the duplicates in my section, including rearranging the connections in the Relationship tab to accomodate the deletions.  
