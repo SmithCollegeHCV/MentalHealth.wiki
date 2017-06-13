@@ -8,6 +8,9 @@
 - Learn nltk
 
 ### End
+- Went through ch 1 of nltk book
+- Worked on paper
+- Started learning about cosine/vector similarity, Tf-Idf
 
 ## Mon 6/12
 ### Goals
