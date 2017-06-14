@@ -3,6 +3,15 @@
 - Convert tables to JSON
 - Finish & submit VIS paper
 
+## Wed 6/14
+### Goals
+- Finish UW lecture on document similarities
+- Help Lucy with cosine similarity Python program
+- Write researcher interface portion of script for VIS submission
+
+### End
+- 
+
 ## Tue 6/13
 ### Goals
 - Learn nltk
