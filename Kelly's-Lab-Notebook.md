@@ -20,6 +20,7 @@
 - Went through ch 1 of nltk book
 - Worked on paper
 - Started learning about cosine/vector similarity, Tf-Idf
+- Wrote clinician interface portion of script for VIS submission
 
 ## Mon 6/12
 ### Goals
