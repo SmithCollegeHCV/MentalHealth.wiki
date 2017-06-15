@@ -1,3 +1,14 @@
+## Thursday 06/15/17  
+### Accomplished  
+* Read up on the functionality and philosophy of NLTK.  
+### To Do  
+* Finally figure out how to get the package onto my computer. (I might need your help in the morning.)
+
+## Wednesday 06/14/17  
+### Accomplished  
+* Try to align questions asked in the clinician forms with the sorts of information included in our data, find some potentially useful ways to group symptoms for/in the interface.  
+* Start to learn about NLTK for Python.  
+  
 ## Tuesday 06/13/17  
 ### Accomplished  
 * Draw up a couple of interface format ideas, one based on Morganne's suggestions of a straightforward design asking one thing at a time, the other closer to a WebMD format.  
