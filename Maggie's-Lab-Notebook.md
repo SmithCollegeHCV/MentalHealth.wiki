@@ -1,6 +1,7 @@
 ## Tuesday 06/13/17  
 ### Accomplished  
 * Draw up a couple of interface format ideas, one based on Morganne's suggestions of a straightforward design asking one thing at a time, the other closer to a WebMD format.  
+> Nice! I'd love to see them tomorrow (6/16) when I'm back on campus
 * Jot down pros and cons for both ideas, and some possible variations that might address different issues.  
 * Share my rough ideas with teammates.  
 ### To Do  
