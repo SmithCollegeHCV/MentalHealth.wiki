@@ -1,3 +1,14 @@
+## Wed 6/14
+### Goals
+- Edit paper
+- Write Morganne's expert's evaluation based on interview
+- Finish VIS video script
+- Finalize name of bubble interface
+- (if time) look into how to cluster things with Python
+
+### End
+- 
+
 # Goals for the Week of 6/12
 - Finish & check over new format of DSM data tables
 - Convert tables to JSON
@@ -10,6 +21,10 @@
 - Write researcher interface portion of script for VIS submission
 
 ### End
+- Went through some of UW lecture
+- Edited paper
+- Tried to come up with some names for the bubble interface
+- Wrote questions for expert evaluation with Morganne
 - > conducted expert evaluation with Morganne for paper (may want to add a new page for your notes)
 
 ## Tue 6/13
