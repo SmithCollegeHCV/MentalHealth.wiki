@@ -10,7 +10,7 @@
 - Write researcher interface portion of script for VIS submission
 
 ### End
-- 
+- > conducted expert evaluation with Morganne for paper (may want to add a new page for your notes)
 
 ## Tue 6/13
 ### Goals
