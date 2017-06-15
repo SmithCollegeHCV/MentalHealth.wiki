@@ -1,4 +1,9 @@
-## Wed 6/14
+# Goals for the Week of 6/12
+- Finish & check over new format of DSM data tables
+- Convert tables to JSON
+- Finish & submit VIS paper
+
+## Thu 6/15
 ### Goals
 - Edit paper
 - Write Morganne's expert's evaluation based on interview
@@ -7,12 +12,9 @@
 - (if time) look into how to cluster things with Python
 
 ### End
-- 
-
-# Goals for the Week of 6/12
-- Finish & check over new format of DSM data tables
-- Convert tables to JSON
-- Finish & submit VIS paper
+- Edited paper
+- Wrote Morganne's expert's evaluation based on interview
+- I think we've narrowed our list of potential names down to 2
 
 ## Wed 6/14
 ### Goals
