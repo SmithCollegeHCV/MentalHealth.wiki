@@ -1,3 +1,8 @@
+## Friday 06/16/17  
+### Accomplished  
+* Continue to read up and get a better handle on NLTK and NLP in general. Try to wrap my head around all the symbols used in explanation of documents as vectors, cosine similarity, and why inverse document frequency is an important metric.  
+* Discuss with Kelly and Ji Young the interface format ideas I drew up on Tuesday. Talk together about pros and cons, suggestions and possible variations.  
+  
 ## Thursday 06/15/17  
 ### Accomplished  
 * Read up on the functionality and philosophy of NLTK.  
@@ -7,7 +12,7 @@
 ## Wednesday 06/14/17  
 ### Accomplished  
 * Try to align questions asked in the clinician forms with the sorts of information included in our data, find some potentially useful ways to group symptoms for/in the interface.  
-* Start to learn about NLTK for Python.  
+* Start to learn from Lucy about NLTK for Python.  
   
 ## Tuesday 06/13/17  
 ### Accomplished  
