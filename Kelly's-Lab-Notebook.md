@@ -12,7 +12,12 @@
 - (if time) look into how to cluster things with Python
 
 ### End
-- 
+- Finished paper
+- Worked through more of Python clustering tutorial
+- Talked with Maggie and Ji Young about Maggie's interface design ideas
+- Made video storyboard
+- Recorded video voiceover
+- Attempted to help Ji Young figure out how to add diagnosis names to interface. I wasn't very helpful though lol
 
 ## Thu 6/15
 ### Goals
