@@ -3,6 +3,17 @@
 - Convert tables to JSON
 - Finish & submit VIS paper
 
+## Fri 6/16
+### Goals
+- Finish paper
+- Finish VIS video?
+- Fill out VIS poster submission form
+- Submit everything for VIS poster
+- (if time) look into how to cluster things with Python
+
+### End
+- 
+
 ## Thu 6/15
 ### Goals
 - Edit paper
