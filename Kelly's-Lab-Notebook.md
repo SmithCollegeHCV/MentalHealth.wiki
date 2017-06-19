@@ -9,7 +9,8 @@
 - Plug in symptom and diagnosis data into python program
 
 ### End
-- 
+- Started turning DSM updated spreadsheet into dictionary using Python (needed for auto-clustering), then stopped b/c Jordan is going to write a web scraper faster
+- Looked into how to create adjacency matrix - ran someone else's program, need to figure out how to put our data into it
 
 # Goals for the Week of 6/12
 - Finish & check over new format of DSM data tables
