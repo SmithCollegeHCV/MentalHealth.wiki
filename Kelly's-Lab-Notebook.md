@@ -1,3 +1,16 @@
+# Goals for the Week of 6/19
+- Try to group the symptoms using sklearn.cluster
+- Discuss interface look
+- Start work on interface?
+
+## Mon 6/19
+### Goals
+- Figure out exactly how k-means clustering in sklearn.cluster works
+- Plug in symptom and diagnosis data into python program
+
+### End
+- 
+
 # Goals for the Week of 6/12
 - Finish & check over new format of DSM data tables
 - Convert tables to JSON
