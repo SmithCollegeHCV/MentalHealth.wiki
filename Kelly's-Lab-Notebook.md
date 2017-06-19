@@ -1,7 +1,7 @@
 # Goals for the Week of 6/19
 - Try to group the symptoms using sklearn.cluster
 - Discuss interface look
-- Start work on interface?
+- Start work on front-end of interface?
 
 ## Mon 6/19
 ### Goals
