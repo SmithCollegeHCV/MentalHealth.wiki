@@ -1,3 +1,8 @@
+## Monday 06/19/17  
+### Accomplished  
+* Help to Lucy on her document similarity matrix endeavors, by talking it out and searching the web for hints.  
+* Discuss some new ideas for the interface with Jordan (thanks, Jordan!), chew on them for a while, then relay them to lab mates, in terms of starting the clinician at a higher level of categorization (domains), and more active back end to ensure we ask only the most relevant questions.  
+  
 ## Friday 06/16/17  
 ### Accomplished  
 * Continue to read up and get a better handle on NLTK and NLP in general. Try to wrap my head around all the symbols used in explanation of documents as vectors, cosine similarity, and why inverse document frequency is an important metric.  
