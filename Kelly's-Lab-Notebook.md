@@ -5,6 +5,15 @@
 
 ## Mon 6/19
 ### Goals
+- Gift and development officers' event
+- Figure out how d3 adjacency matrix works
+- Plug in symptom and diagnosis data into python clustering program
+
+### End
+-
+
+## Mon 6/19
+### Goals
 - Figure out exactly how k-means clustering in sklearn.cluster works
 - Plug in symptom and diagnosis data into python program
 
