@@ -3,6 +3,14 @@
 - Discuss interface look
 - Start work on front-end of interface?
 
+## Wed 6/21
+### Goals
+- Help Lucy and Maggie turn results of python program (in csv?) into json format
+- Put that json file into adjacency matrix
+
+### End
+- 
+
 ## Tue 6/20
 ### Goals
 - Gift and development officers' event
@@ -10,7 +18,8 @@
 - Plug in symptom and diagnosis data into python clustering program
 
 ### End
--
+- Participated in gift and development officers' event
+- I think I know how Mike Bostock's adjacency matrix works and how the json data to be fed into the matrix should be formatted. I ran it on my own computer with a few style changes
 
 ## Mon 6/19
 ### Goals
