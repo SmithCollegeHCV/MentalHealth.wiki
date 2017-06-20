@@ -3,7 +3,7 @@
 - Discuss interface look
 - Start work on front-end of interface?
 
-## Mon 6/19
+## Tue 6/20
 ### Goals
 - Gift and development officers' event
 - Figure out how d3 adjacency matrix works
