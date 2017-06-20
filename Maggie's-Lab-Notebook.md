@@ -1,3 +1,14 @@
+## Tuesday 06/20/17  
+### Accomplished  
+* Outline, practice, and time my micro-talk for the Development Gift Officers. I was nervous, but it went well.  
+* Work through the cosine similarity matrix code with Lucy, changing the approach to creating the data frame and assigning its values. Yay for efficiency!  
+* Give the matrix code new practice runs with different groups of sample diagnoses. It's working smoothly, revealing no glaring issues with our categories YET. However, symptoms that are often repeated verbatim (like adl) result in misleadingly high similarity measures compared with symptoms that are largely the same but are less repetitive.  
+* Skim through our newly scraped DSM file (again: thanks, Jordan!). Puzzle over how to clean the raw text of all the extraneous, un-differentiated sections like "Prevalence" that come after the diagnostic criteria.  
+### To Do  
+* Figure out how to pare DSM text down to only diagnostic sections.  
+* Try out the matrix on all the diagnoses!! (woah)
+* Figure out how to get NLTK to quit giving me trouble. I won't lie, I'm a bit embarrassed I'm still having problems.  
+
 ## Monday 06/19/17  
 ### Accomplished  
 * Help to Lucy on her document similarity matrix endeavors, by talking it out and searching the web for hints.  
