@@ -1,9 +1,10 @@
 ## Wednesday 06/21/17  
 ### Accomplished  
 * Resolve both the issues with nltk and the confusion about DSM text.  
-* Work to eliminate the duplicates and emissions by using a new method of combing through our symptom data for discrepancies between the two tabs.  
+* Work on eliminating the duplicates and emissions by using a new method of combing through our symptom data for discrepancies between the two tabs.  
+* Butt heads with another package. I have much to learn, I guess.
 ### To Do  
-* Road trip! *beep beep*
+* Road trip!  *beep beep*
 
 ## Tuesday 06/20/17  
 ### Accomplished  
