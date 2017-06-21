@@ -1,3 +1,10 @@
+## Wednesday 06/21/17  
+### Accomplished  
+* Resolve both the issues with nltk and the confusion about DSM text.  
+* Work to eliminate the duplicates and emissions by using a new method of combing through our symptom data for discrepancies between the two tabs.  
+### To Do  
+* Road trip! *beep beep*
+
 ## Tuesday 06/20/17  
 ### Accomplished  
 * Outline, practice, and time my micro-talk for the Development Gift Officers. I was nervous, but it went well.  
@@ -7,7 +14,7 @@
 ### To Do  
 * Figure out how to pare DSM text down to only diagnostic sections.  
 * Try out the matrix on all the diagnoses!! (woah)
-* Figure out how to get NLTK to quit giving me trouble. I won't lie, I'm a bit embarrassed I'm still having problems.  
+* Figure out how to get nltk to quit giving me trouble. I won't lie, I'm a bit embarrassed I'm still having problems.  
 
 ## Monday 06/19/17  
 ### Accomplished  
@@ -16,12 +23,12 @@
   
 ## Friday 06/16/17  
 ### Accomplished  
-* Continue to read up and get a better handle on NLTK and NLP in general. Try to wrap my head around all the symbols used in explanation of documents as vectors, cosine similarity, and why inverse document frequency is an important metric.  
+* Continue to read up and get a better handle on nltk and NLP in general. Try to wrap my head around all the symbols used in explanation of documents as vectors, cosine similarity, and why inverse document frequency is an important metric.  
 * Discuss with Kelly and Ji Young the interface format ideas I drew up on Tuesday. Talk together about pros and cons, suggestions and possible variations.  
   
 ## Thursday 06/15/17  
 ### Accomplished  
-* Read up on the functionality and philosophy of NLTK.  
+* Read up on the functionality and philosophy of nltk.  
 ### To Do  
 * Finally figure out how to get the package onto my computer. (I might need your help in the morning.)
 
