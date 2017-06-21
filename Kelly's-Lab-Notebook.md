@@ -9,7 +9,9 @@
 - Put that json file into adjacency matrix
 
 ### End
-- 
+- Updated adjacency matrix so it's compatible with D3 v4
+- Removed some repeats from DSM table
+- Learned about format for JSON
 
 ## Tue 6/20
 ### Goals
