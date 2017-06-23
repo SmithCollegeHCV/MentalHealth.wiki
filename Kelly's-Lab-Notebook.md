@@ -3,9 +3,16 @@
 - Discuss interface look
 - Start work on front-end of interface?
 
+## Fri 6/23
+### End
+- Worked on adapting Python clustering program for DSM text analysis
+- Tried to run cosine similarity program with Lucy
+- Put sample cosine similarity data into JSON format
+- Put data into adjacency matrix. Doesn't work; need to debug.
+
 ## Wed 6/21
 ### Goals
-- Help Lucy and Maggie turn results of python program (in csv?) into json format
+- Help Lucy and Maggie turn results of python program (in csv?) into JSON format
 - Put that json file into adjacency matrix
 
 ### End
