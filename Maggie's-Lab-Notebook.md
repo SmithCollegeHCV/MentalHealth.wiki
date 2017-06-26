@@ -1,3 +1,9 @@
+## Monday 06/26/17  
+### Accomplished
+* Install a bunch of packages (with a measure of difficulty) to facilitate the cosine similarity matrix.  
+* Try a few methods of formatting a list of dictionaries into a JSON file.
+* Run & fiddle with cosine similarity code to make it workable on a mac.
+
 ## Wednesday 06/21/17  
 ### Accomplished  
 * Resolve both the issues with nltk and the confusion about DSM text.  
