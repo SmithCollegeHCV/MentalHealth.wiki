@@ -1,3 +1,10 @@
+## Mon 6/26
+### Goal
+- Get adjacency matrix to work
+
+### End
+- 
+
 # Goals for the Week of 6/19
 - Try to group the symptoms using sklearn.cluster
 - Discuss interface look
