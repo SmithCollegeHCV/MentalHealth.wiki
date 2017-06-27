@@ -1,9 +1,9 @@
 ## Tue 6/27
 ### Goal
-- Figure out why 2-D array isn't being created correctly
+- Figure out why 3-D array isn't being created correctly
 
 ### End
-- 
+- Cosine similarities are displayed diagonally; the others aren't showing up still.
 
 ## Mon 6/26
 ### Goal
@@ -11,7 +11,7 @@
 
 ### End
 - Fixed some formatting issues in sample JSON file
-- Still debugging adjacency matrix. Diagnosis names show up on axes. 2-D array (not the display; the internal data structure) isn't being created correctly. Still not really sure why.
+- Still debugging adjacency matrix. Diagnosis names show up on axes. 3-D array (not the display; the internal data structure) isn't being created correctly. Still not really sure why.
 
 # Goals for the Week of 6/19
 - Try to group the symptoms using sklearn.cluster
