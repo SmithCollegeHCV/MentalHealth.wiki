@@ -1,3 +1,13 @@
+## Tuesday 06/27/17  
+### Accomplished  
+* Finish (for the time being) code converting the code/chapter csv into json.  
+* Edit chunks of DSM text both from Lucy's files and Jordan's scraped text by both enacting small edits to make the text readable (replacing non-ascii characters, adding a space after every period), and in some cases inserting missing codes or reordering out-of-sequence lines that would cause faulty cosine similarity program output.  
+* Run Lucy's dsm text files through cosine similarity to check for time and functionality, then search out and resolve repetitive codes when the issue arises.  
+* Discuss bigger-picture project direction and the place of text mining in the objectives of the project. It's always good to have a little perspective.  
+### To Do  
+* Finish making sure there are no more missing codes or out-of-sequence lines in dsm-text(1).txt.
+* Try running the whole shebang through the cosine similarity program. (I'm betting on 32 minutes.)
+
 ## Monday 06/26/17  
 ### Accomplished
 * Install a bunch of packages (with a measure of difficulty) to facilitate the cosine similarity matrix.  
