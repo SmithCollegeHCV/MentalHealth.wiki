@@ -1,3 +1,9 @@
+## Wednesday 06/28/17  
+### Accomplished  
+* Finish making sure there are no more missing codes or out-of-sequence lines in dsm-text(1).txt.  
+* Try running the entire text through the cosine similarity program. (My mac quit around 2 hours.)  
+* Start the process of making sure no tables' codes have been emitted.  
+  
 ## Tuesday 06/27/17  
 ### Accomplished  
 * Finish (for the time being) code converting the code/chapter csv into json.  
