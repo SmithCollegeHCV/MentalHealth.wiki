@@ -1,9 +1,18 @@
+## Thu 6/29
+### Goal
+- Put cosine similarity data into adjacency matrix
+- Get tooltips to display cosine value
+
+### End
+-
+
 ## Wed 6/28
 ### Goal
 - Display all colors/cosine similarities in adjacency matrix
 
 ### End
-- 
+- Got adjacency matrix to work!!!
+- Still trying to get tooltips to display the exact cosine value
 
 ## Tue 6/27
 ### Goal
