@@ -1,9 +1,17 @@
+## Wed 6/28
+### Goal
+- Display all colors/cosine similarities in adjacency matrix
+
+### End
+- 
+
 ## Tue 6/27
 ### Goal
 - Figure out why 3-D array isn't being created correctly
 
 ### End
 - Cosine similarities are displayed diagonally; the others aren't showing up still.
+- Team meeting
 
 ## Mon 6/26
 ### Goal
@@ -215,9 +223,7 @@
 - Finish bipolar specifiers
 
 ### End
-- Worked on bipolar specifiers; a few questions to ask Morganne/Jordan:
-* is specifier on the episode put in specifier tab?
-* severity? severities for episode & anxious distress are so different. specify severity for each present episode?
+- Worked on bipolar specifiers; a few questions to ask Morganne/Jordan
 
 ## Fri 5/26
 - Talked to Morganne
