@@ -3,6 +3,9 @@
 * Finish making sure there are no more missing codes or out-of-sequence lines in dsm-text(1).txt.  
 * Try running the entire text through the cosine similarity program. (My mac quit around 2 hours.)  
 * Start the process of making sure no tables' codes have been emitted.  
+### To Do  
+* Continue searching out tables' contents in text file, starting where I left off in the anxiety chapter.  
+* Write a program to format another csv into a json file of cosine similarity values.
   
 ## Tuesday 06/27/17  
 ### Accomplished  
