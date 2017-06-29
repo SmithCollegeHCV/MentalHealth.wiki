@@ -1,10 +1,22 @@
+## Fri 6/30
+### Goal
+- Put cosine similarity data for based on binary codes and whole DSM into adjacency matrix
+
+### End
+- 
+
 ## Thu 6/29
 ### Goal
 - Put cosine similarity data into adjacency matrix
 - Get tooltips to display cosine value
 
 ### End
--
+- Tooltips now display correct cosine values
+- Fill color of squares in matrix now more accurately computed
+- Added diagnosis names to codes
+- Cleaned up/streamlined adjacency matrix code a bit
+- Started looking into k-means clustering with cosine similarity, but it seems there's some uncertainty as to whether or not you can actually use cosine similarity with k-means (usually people use Euclidean distance). Looking into alternate clustering methods.
+- Tried to get rid of all spaces in dictionary with full DSM data by using command-F and replace all. Sublime crashed. Microsoft Word has taken more than half an hour and is still going.
 
 ## Wed 6/28
 ### Goal
@@ -48,7 +60,7 @@
 - Put that json file into adjacency matrix
 
 ### End
-- Updated adjacency matrix so it's compatible with D3 v4
+- Updated adjacency matrix code so it's compatible with D3 v4
 - Removed some repeats from DSM table
 - Learned about format for JSON
 
