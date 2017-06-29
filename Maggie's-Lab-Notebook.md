@@ -1,3 +1,8 @@
+## Thursday 06/29/17  
+### Accomplished  
+* Write a program to read data on different diagnoses' chapter, code, and cosine similarity with each other from a csv and create a JSON file by way of a python dictionary. Start out with sample data and work up to the whole deal. Adjust to include names and try to discard spaces for Kelly. Hit a couple of road blocks with hidden characters along the way.  
+* Continue working to make sure that the text data we have is comprehensive. Start to question where we included the codes of some diagnoses' subsets, but not others. Keep searching out tables.
+
 ## Wednesday 06/28/17  
 ### Accomplished  
 * Finish making sure there are no more missing codes or out-of-sequence lines in dsm-text(1).txt.  
