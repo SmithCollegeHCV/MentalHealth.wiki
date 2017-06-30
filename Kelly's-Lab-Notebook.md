@@ -3,7 +3,9 @@
 - Put cosine similarity data for based on binary codes and whole DSM into adjacency matrix
 
 ### End
-- 
+- Put data into adjacency matrices
+- Tried to fix margins. They still look too wide if you want to display more of the label. If you try to make them smaller, they cut off a lot of the label.
+- Tried to put tooltips on labels. Was unable to get them to display data from .json
 
 ## Thu 6/29
 ### Goal
