@@ -1,3 +1,24 @@
+## Wednesday 07/05/17  
+### Accomplished  
+* Write program with Lucy to compute tf-idf for every phrase in the DSM, currently working with n-gram size 6. (So much tinkering and debugging!)  
+* Discuss appropriate n-gram granularity, considering the amount of specificity or nuance we want our program to pick up on.
+* Decide with Jordan's help to narrow down the clustering dimensions by creating a data frame of the score of each phrase for each diagnosis, then omit the phrases that have sufficiently small maximum scores. This will hopefully mitigate the high-dimensionality problem I was learning about on Monday.  
+### To Do  
+* Talk to Jordan about n-gram plans and program efficiency.
+  
+## Monday 07/03/17  
+### Accomplished  
+* Read up on the "curse of dimensionality" and try to work out a way we can effectively cluster in thousand-dimensional space, especially when our data has such small values.  
+* Finish going through text file to ensure that the analysis we're doing is based off of complete data, as last mentioned on Thursday.  
+  
+## Friday 06/30/17  
+### Accomplished  
+* Research how to do k-means clustering (based on Euclidean distance) on cosine similarities, read a number of discussions on stack overflow and cross validated.   
+* Realize through discussion with Lucy that to cluster we won't be using cosine similarities, but instead we'll be taking a step back to the high-dimensional space where each word group is a dimension.  
+* Really talk out the meaning of the dimensional structure and forge an outline for the code to get us there.  
+### To Do  
+* Write the code Lucy and I discussed to find each phrase's tf-idf for clustering.
+
 ## Thursday 06/29/17  
 ### Accomplished  
 * Write a program to read data on different diagnoses' chapter, code, and cosine similarity with each other from a csv and create a JSON file by way of a python dictionary. Start out with sample data and work up to the whole deal. Adjust to include names and try to discard spaces for Kelly. Hit a couple of road blocks with hidden characters along the way.  
