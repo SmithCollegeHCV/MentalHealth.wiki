@@ -1,3 +1,9 @@
+## Thursday 07/06/17  
+### Accomplished  
+* Work with Jordan on getting program to generate tf-idf matrix to run in parallel.  
+* Adjust the way we generate tf-idf to a method that gives us more options for output and tweaking the process.  
+* Start to focus into the cosine similarity and tf-idf output we do have, reading through diagnoses to see how well the scores are picking up on content, working toward a conclusion on the validity of our categories so far.
+
 ## Wednesday 07/05/17  
 ### Accomplished  
 * Write program with Lucy to compute tf-idf for every phrase in the DSM, currently working with n-gram size 6. (So much tinkering and debugging!)  
