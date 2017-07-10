@@ -1,3 +1,12 @@
+## Monday 07/10/17  
+### Accomplished  
+* Catch up on Lucy's work from Friday, reading over her report document and discussing with Kelly the issues raised there.  
+* Delete word chunks like numbers, redundant phrases and diagnosis names that will not prove useful in our analysis.  
+* Learn about the concepts of Principal Component Analysis from Jordan, then continue to read up on the method through SDS 293 lectures and labs, and a bit of Googling.  
+### To Do  
+* Begin applying PCA to tf-idf data.  
+* Ask Jordan about the potential connections revealed by diagnosis names used in separate diagnosis descriptions, suggesting considerable overlap.  
+
 ## Thursday 07/06/17  
 ### Accomplished  
 * Work with Jordan on getting program to generate tf-idf matrix to run in parallel.  
