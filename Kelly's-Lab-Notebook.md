@@ -1,3 +1,12 @@
+## Mon 7/10
+### Goals
+- Read Lucy's notes
+- Get caught up on what happened last week
+- Get rid of meaningless/similar word chunks
+
+### End
+- 
+
 ## Fri 6/30
 ### Goal
 - Put cosine similarity data for based on binary codes and whole DSM into adjacency matrix
@@ -8,7 +17,7 @@
 - Tried to put tooltips on labels. Was unable to get them to display data from .json
 
 ## Thu 6/29
-### Goal
+### Goals
 - Put cosine similarity data into adjacency matrix
 - Get tooltips to display cosine value
 
