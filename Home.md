@@ -2,6 +2,7 @@ Use this space to keep track of your progress!
 
 * [[Ji Young's Lab Notebook]]
 * [[Kelly's Lab Notebook]]
+* [Lucy's Lab Notebook](https://github.com/lucysz/MentalHealth/wiki)
 * [[Maggie's Lab Notebook]]
 * [Yue's Lab Notebook](https://github.com/yuekuang/MentalHealth/wiki)
 
