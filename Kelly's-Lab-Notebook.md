@@ -5,7 +5,13 @@
 - Get rid of meaningless/similar word chunks
 
 ### End
-- 
+- Read Lucy's notes
+- Caught up on what happened last week
+- Listened to Jordan's mini-lesson on PCA
+- Removed some meaningless/similar word chunks from dataset
+- Ran SDS293 lab 18 code in R Markdown
+- Attempted to understand first halves of Jordan's two lectures on PCA
+- Imported and accessed Lucy's tf-idf data in R Markdown
 
 ## Fri 6/30
 ### Goal
