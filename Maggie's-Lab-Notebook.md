@@ -1,3 +1,16 @@
+## Tuesday 07/11/17  
+# Accomplished  
+* Examine the PC1 v PC2 scatterplot Jordan helped us by making, noticing where clusters alreadoy begin to separate themselves, and where some of our phrase dimensions all tell us the same thing.  
+* Generate ROC curve showing cumulative percentage of data variance explained by each consecutive principal component. Admire the beautiful arch.  
+* Delete the rest of the word chunks we've decided to exclude, mainly diagnosis names. Generate the curve again without these phrases and observe how its initial slope and arch increased slightly. (Yes!)  
+* Generate "elbow plot" showing within-group sum of squares for each increase in k clusters. Note that although there may not be a discernible elbow, there are rules of thumb to help us land on a suitable k value.  
+* Help Ji Young and Yue brainstorm what categories belong in which domains, talking through examples and creating lists on the whiteboard.  
+* Cluster, then create a scatterplot matrix with points colored by which cluster they were assigned to. Each plot compares to PC dimensions, showing how each helps to separate out groups.  
+* Ask a bunch of questions and talk over how to conceptualize this process with Jordan and Kelly.
+# To Do  
+* Start printing out the contents of each cluster and analyzing group cohesiveness using our domain knowledge.  
+* Keep poking around until we figure out which number of PC dimensions and which value of k best describe the clusters in the data.  
+  
 ## Monday 07/10/17  
 ### Accomplished  
 * Catch up on Lucy's work from Friday, reading over her report document and discussing with Kelly the issues raised there.  
@@ -6,13 +19,13 @@
 ### To Do  
 * Begin applying PCA to tf-idf data.  
 * Ask Jordan about the potential connections revealed by diagnosis names used in separate diagnosis descriptions, suggesting considerable overlap.  
-
+  
 ## Thursday 07/06/17  
 ### Accomplished  
 * Work with Jordan on getting program to generate tf-idf matrix to run in parallel.  
 * Adjust the way we generate tf-idf to a method that gives us more options for output and tweaking the process.  
 * Start to focus into the cosine similarity and tf-idf output we do have, reading through diagnoses to see how well the scores are picking up on content, working toward a conclusion on the validity of our categories so far.
-
+  
 ## Wednesday 07/05/17  
 ### Accomplished  
 * Write program with Lucy to compute tf-idf for every phrase in the DSM, currently working with n-gram size 6. (So much tinkering and debugging!)  
