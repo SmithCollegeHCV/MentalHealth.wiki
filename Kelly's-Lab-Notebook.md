@@ -1,3 +1,19 @@
+## Wed 7/12
+### Goals
+- Print out the diagnoses and key words in each cluster
+- Pare unimportant key words as necessary
+
+### By end
+- 
+
+## Tue 7/11
+### By end
+- Categorized old symptom groups with Ji Young, Yue, and Maggie
+With Maggie:
+- Displayed our data in the two principal components graphs explaining the variance, graph showing the first two principal components, k-means cluster plot with principal components
+- Played around with different numbers of clusters and principal components
+- Discussed results with Jordan
+
 ## Mon 7/10
 ### Goals
 - Read Lucy's notes
