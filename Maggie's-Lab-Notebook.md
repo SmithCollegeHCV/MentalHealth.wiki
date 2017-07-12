@@ -1,6 +1,6 @@
 ## Tuesday 07/11/17  
 ### Accomplished  
-* Examine the PC1 v PC2 scatterplot Jordan helped us by making, noticing where clusters alreadoy begin to separate themselves, and where some of our phrase dimensions all tell us the same thing.  
+* Examine the PC1 v PC2 scatterplot Jordan helped us by making, noticing where clusters already begin to separate themselves, and where some of our phrase dimensions all tell us the same thing.  
 * Generate ROC curve showing cumulative percentage of data variance explained by each consecutive principal component. Admire the beautiful arch.  
 * Delete the rest of the word chunks we've decided to exclude, mainly diagnosis names. Generate the curve again without these phrases and observe how its initial slope and arch increased slightly. (Yes!)  
 * Generate "elbow plot" showing within-group sum of squares for each increase in k clusters. Note that although there may not be a discernible elbow, there are rules of thumb to help us land on a suitable k value.  
