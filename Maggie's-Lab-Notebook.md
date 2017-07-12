@@ -1,5 +1,5 @@
 ## Tuesday 07/11/17  
-# Accomplished  
+### Accomplished  
 * Examine the PC1 v PC2 scatterplot Jordan helped us by making, noticing where clusters alreadoy begin to separate themselves, and where some of our phrase dimensions all tell us the same thing.  
 * Generate ROC curve showing cumulative percentage of data variance explained by each consecutive principal component. Admire the beautiful arch.  
 * Delete the rest of the word chunks we've decided to exclude, mainly diagnosis names. Generate the curve again without these phrases and observe how its initial slope and arch increased slightly. (Yes!)  
@@ -7,7 +7,7 @@
 * Help Ji Young and Yue brainstorm what categories belong in which domains, talking through examples and creating lists on the whiteboard.  
 * Cluster, then create a scatterplot matrix with points colored by which cluster they were assigned to. Each plot compares to PC dimensions, showing how each helps to separate out groups.  
 * Ask a bunch of questions and talk over how to conceptualize this process with Jordan and Kelly.
-# To Do  
+### To Do  
 * Start printing out the contents of each cluster and analyzing group cohesiveness using our domain knowledge.  
 * Keep poking around until we figure out which number of PC dimensions and which value of k best describe the clusters in the data.  
   
