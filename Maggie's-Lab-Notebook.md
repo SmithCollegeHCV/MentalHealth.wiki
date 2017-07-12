@@ -1,3 +1,13 @@
+## Wednesday 07/12/17  
+### Accomplished  
+* Start looking into what diagnoses are grouped together. Like seen in the PC1 v PC2 plot, run into a first one that seems cohesive, but others that get fuzzier. Get distracted by changing output. (Thanks for the help, Jordan!)  
+* Keep talking about appropriate k values and number of PCs to retain, still without coming to any conclusions. (See second "To Do" item.)  
+* Learn about accuracy of translating between original data space and PCA space, and decide to stay safe for now by including all PCs to get back un-distorted data. Convert data back from PCA space into our original dimensions.  
+* Help some Smith Sustainability interns refine a cycling wiki-survey interface. That was cool.  
+### To Do  
+* Figure out how to retain the cluster labels as we re-translate the data back into our original dimensions, or if they're already being retained, figure how to access them.  
+* Appropriate k values and number of PCs may come down to how we feel about the cohesiveness of the groups when clustered using different specifications, which we'll be able to better see with the program Kelly's writing for looking at all the diagnosis titles side-by side using the cluster output.
+
 ## Tuesday 07/11/17  
 ### Accomplished  
 * Examine the PC1 v PC2 scatterplot Jordan helped us by making, noticing where clusters already begin to separate themselves, and where some of our phrase dimensions all tell us the same thing.  
