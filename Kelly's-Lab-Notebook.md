@@ -1,6 +1,7 @@
 ## Thu 7/13
 ### Goals
-- 
+- Finish filling in the names that the program couldn't find
+- Analyze clusters
 
 ### By end
 -
