@@ -1,10 +1,19 @@
+## Fri 7/14
+### Goals
+
 ## Thu 7/13
 ### Goals
 - Finish filling in the names that the program couldn't find
 - Analyze clusters
 
 ### By end
--
+- Finished filling in the names that the program couldn't find
+- Altered name/code matcher program so it would fill in all the names
+- Looked over 7 clusters with Maggie and decided to do 12 clusters
+- Ran 12 cluster data through name program
+- Started building a bubble chart to display clusters
+- Tried to wrap text labels on bubbles; haven't quite figured it out yet
+- Looked into alternative data visualizations. Decided to stick with bubble charts for now unless anyone has a better idea?
 
 ## Wed 7/12
 ### Goals
