@@ -1,3 +1,18 @@
+## 07/14
+- [x] Divided up the different categories and put evidence and symptoms of each together. 
+- [x] Started creating subcategories (done with attachment and cogdev) -- there were a few weird ones
+
+## 07/13
+- [x] Used JQuery to make the onclick work (If you click on the domain, the website will show you the list of categories in that domain)
+- [x] Had problems with SQL regarding the data where there was only one symptom with that category. 
+
+## 07/12
+- [x] Worked on designing the interface
+
+## 07/11
+- [x] Talked to Jordan about the interface (probably should have started the interface when other people were working on clustering) 
+- [x] Started creating the interface -- domains and heading 
+
 ## 06/27
 - [x] Discussed the design of the interface with other lab members
 - [x] I got our basic template of the interface to connect using Flask (_The CSS file should be in a folder called "static" which is on the same level as "templates"_)
