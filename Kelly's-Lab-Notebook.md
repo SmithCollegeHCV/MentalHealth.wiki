@@ -1,5 +1,11 @@
 ## Fri 7/14
 ### Goals
+- Get bubble chart to display different colors for each cluster
+- Wrap text labels on bubbles
+- Help Ji Young and Yue with interface?
+
+### End
+- 
 
 ## Thu 7/13
 ### Goals
