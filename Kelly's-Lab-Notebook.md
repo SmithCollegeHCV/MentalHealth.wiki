@@ -1,3 +1,12 @@
+## Mon 7/17
+### Goals
+- Vertically center text labels
+- Check in with Maggie re: cluster key words
+- Help Ji Young and Yue with interface?
+
+### End
+-
+
 ## Fri 7/14
 ### Goals
 - Get bubble chart to display different colors for each cluster
@@ -5,7 +14,8 @@
 - Help Ji Young and Yue with interface?
 
 ### End
-- 
+- Bubble chart now displays different colors for each cluster
+- Text label wraps inside each bubble (thanks Evan!)
 
 ## Thu 7/13
 ### Goals
