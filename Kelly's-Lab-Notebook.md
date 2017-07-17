@@ -5,7 +5,9 @@
 - Help Ji Young and Yue with interface?
 
 ### End
--
+- Generated data for 20 clusters
+- Added chapters to cluster data and visualizations
+- Fixed naming errors
 
 ## Fri 7/14
 ### Goals
