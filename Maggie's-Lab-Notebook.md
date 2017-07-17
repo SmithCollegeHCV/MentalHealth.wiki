@@ -1,3 +1,15 @@
+## Monday 07/17/17  
+### Accomplished  
+* Redirect R fiddling from trying to find a row max for each diagnosis to trying to assess each cluster based on its centroid and converting back from PC-space.  
+* Read around and explore R.
+* Analyze bubble chart and talk out the patterns with Kelly at different numbers of clusters, then later once chapters have been added to the visualization.
+### To Do  
+* Talk to Jordan about how to successfully convert centroids back into original space. Resolve the feeling of spinning my wheels, understanding what needs to be done but not how to do it.
+
+## Friday 07/14/17  
+### Accomplished  
+
+
 ## Thursday 07/13/17  
 ### Accomplished  
 * Twisting and shuffling the datasets around to a format where each code has all tf-idf values, an index, and its assigned cluster. Much trial and error.  
