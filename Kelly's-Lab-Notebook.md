@@ -1,10 +1,19 @@
 ## Mon 7/17
 ### Goals
 - Vertically center text labels
+- Split text by slashes and hyphens so words wrap more cleanly
+- Analyze data
+
+### By end
+
+
+## Mon 7/17
+### Goals
+- Vertically center text labels
 - Check in with Maggie re: cluster key words
 - Help Ji Young and Yue with interface?
 
-### End
+### By end
 - Generated data for 20 clusters
 - Added chapters to cluster data and visualizations
 - Fixed naming errors
@@ -15,7 +24,7 @@
 - Wrap text labels on bubbles
 - Help Ji Young and Yue with interface?
 
-### End
+### By end
 - Bubble chart now displays different colors for each cluster
 - Text label wraps inside each bubble (thanks Evan!)
 
@@ -57,7 +66,7 @@ With Maggie:
 - Get caught up on what happened last week
 - Get rid of meaningless/similar word chunks
 
-### End
+### By end
 - Read Lucy's notes
 - Caught up on what happened last week
 - Listened to Jordan's mini-lesson on PCA
@@ -70,7 +79,7 @@ With Maggie:
 ### Goal
 - Put cosine similarity data for based on binary codes and whole DSM into adjacency matrix
 
-### End
+### By end
 - Put data into adjacency matrices
 - Tried to fix margins. They still look too wide if you want to display more of the label. If you try to make them smaller, they cut off a lot of the label.
 - Tried to put tooltips on labels. Was unable to get them to display data from .json
@@ -80,7 +89,7 @@ With Maggie:
 - Put cosine similarity data into adjacency matrix
 - Get tooltips to display cosine value
 
-### End
+### By end
 - Tooltips now display correct cosine values
 - Fill color of squares in matrix now more accurately computed
 - Added diagnosis names to codes
@@ -92,7 +101,7 @@ With Maggie:
 ### Goal
 - Display all colors/cosine similarities in adjacency matrix
 
-### End
+### By end
 - Got adjacency matrix to work!!!
 - Still trying to get tooltips to display the exact cosine value
 
@@ -100,7 +109,7 @@ With Maggie:
 ### Goal
 - Figure out why 3-D array isn't being created correctly
 
-### End
+### By end
 - Cosine similarities are displayed diagonally; the others aren't showing up still.
 - Team meeting
 
@@ -108,7 +117,7 @@ With Maggie:
 ### Goal
 - Get adjacency matrix to work
 
-### End
+### By end
 - Fixed some formatting issues in sample JSON file
 - Still debugging adjacency matrix. Diagnosis names show up on axes. 3-D array (not the display; the internal data structure) isn't being created correctly. Still not really sure why.
 
@@ -118,7 +127,7 @@ With Maggie:
 - Start work on front-end of interface?
 
 ## Fri 6/23
-### End
+### By end
 - Worked on adapting Python clustering program for DSM text analysis
 - Tried to run cosine similarity program with Lucy
 - Put sample cosine similarity data into JSON format
@@ -129,7 +138,7 @@ With Maggie:
 - Help Lucy and Maggie turn results of python program (in csv?) into JSON format
 - Put that json file into adjacency matrix
 
-### End
+### By end
 - Updated adjacency matrix code so it's compatible with D3 v4
 - Removed some repeats from DSM table
 - Learned about format for JSON
@@ -140,7 +149,7 @@ With Maggie:
 - Figure out how d3 adjacency matrix works
 - Plug in symptom and diagnosis data into python clustering program
 
-### End
+### By end
 - Participated in gift and development officers' event
 - I think I know how Mike Bostock's adjacency matrix works and how the json data to be fed into the matrix should be formatted. I ran it on my own computer with a few style changes
 
@@ -149,7 +158,7 @@ With Maggie:
 - Figure out exactly how k-means clustering in sklearn.cluster works
 - Plug in symptom and diagnosis data into python program
 
-### End
+### By end
 - Started turning DSM updated spreadsheet into dictionary using Python (needed for auto-clustering), then stopped b/c Jordan is going to write a web scraper faster
 - Looked into how to create adjacency matrix - ran someone else's program, need to figure out how to put our data into it
 
@@ -166,7 +175,7 @@ With Maggie:
 - Submit everything for VIS poster
 - (if time) look into how to cluster things with Python
 
-### End
+### By end
 - Finished paper
 - Worked through more of Python clustering tutorial
 - Talked with Maggie and Ji Young about Maggie's interface design ideas
@@ -182,7 +191,7 @@ With Maggie:
 - Finalize name of bubble interface
 - (if time) look into how to cluster things with Python
 
-### End
+### By end
 - Edited paper
 - Wrote Morganne's expert's evaluation based on interview
 - I think we've narrowed our list of potential names down to 2
@@ -193,7 +202,7 @@ With Maggie:
 - Help Lucy with cosine similarity Python program
 - Write researcher interface portion of script for VIS submission
 
-### End
+### By end
 - Went through some of UW lecture
 - Edited paper
 - Tried to come up with some names for the bubble interface
@@ -204,7 +213,7 @@ With Maggie:
 ### Goals
 - Learn nltk
 
-### End
+### By end
 - Went through ch 1 of nltk book
 - Worked on paper
 - Started learning about cosine/vector similarity, Tf-Idf
@@ -218,7 +227,7 @@ With Maggie:
 - Help with table --> JSON code?
 - Figure out correct format of DSM citation
 
-### End
+### By end
 - Made criteria a and b qualifier for a. substances
 - Fixed evidences/symptoms for new withdrawal and tolerance
 - Added categories for new withdrawal and tolerance
@@ -238,7 +247,7 @@ With Maggie:
 - Fix the substance name formats
 - In infos, change number of symptoms required for ch 16 substance disorders
 
-### End
+### By end
 - Fixed substance name formats
 - Changed number of symptoms required for ch 16 substance disorders
 - Started to fix withdrawal/tolerance
@@ -248,14 +257,14 @@ With Maggie:
 ### Goal
 - 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
-### End
+### By end
 - Did about 300 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
 ## Wed 6/7
 ### Goal
 - 200 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
 
-### End
+### By end
 - Did about 250 rows
 
 ## Tue 6/6
@@ -263,7 +272,7 @@ With Maggie:
 - Finish copying names and codes into new table
 - Attach chapters to each diagnosis
 
-### End
+### By end
 - Finished copying names and codes into new table
 - Attached chapters to each diagnosis
 - Copied and pasted about 100 symptoms/evidence/types/ageOfOnsets/num_evidence_reqs
@@ -274,7 +283,7 @@ With Maggie:
 - Standardize format of old DSM Symptoms table
 - Reorganize table into long/skinny format
 
-### End
+### By end
 - Copied over some codes and names into updated DSM table
 - Added some new specifiers to specifiers tab in old DSM Symptoms table
 
@@ -286,7 +295,7 @@ With Maggie:
 ### Goal
 - Finish specifiers for bipolar and depressive disorders
 
-### End
+### By end
 - Finish specifiers for bipolar disorder (Yue did depressive disorder specifiers)
 - Filled in gaps in table; need to finish fixing codes for Bipolar I disorders
 > You definitely got one of the harder chapters! Don't stress too much about getting it exactly right this time around (the authors of the DSM aren't even convinced they got it right!) - if you need to make simplifying assumptions, that's fine - just note them here.
@@ -296,7 +305,7 @@ With Maggie:
 - Finish symptoms/evidence
 - Start revising SDS235 final paper for submission
 
-### End
+### By end
 - Finished symptoms/evidence
 - Started depressive disorder specifiers
 
@@ -305,7 +314,7 @@ With Maggie:
 - Clarify bipolar specifiers
 - Finish symptoms/evidence lines 365-465
 
-### End
+### By end
 - Decided to give up on bipolar specifiers for now
 - Did some symptoms/evidence lines 365-437, asked for clarification on some in that range
 
@@ -313,7 +322,7 @@ With Maggie:
 ### Goal
 - Finish bipolar specifiers
 
-### End
+### By end
 - Worked on bipolar specifiers; a few questions to ask Morganne/Jordan
 
 ## Fri 5/26
