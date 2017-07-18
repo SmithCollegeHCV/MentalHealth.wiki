@@ -1,3 +1,11 @@
+## Wed 7/19
+### Goals
+- Vertically center text labels
+- Analyze new 12 cluster data with 30 PCs
+
+### By end
+- 
+
 ## Tue 7/18
 ### Goals
 - Vertically center text labels
@@ -5,7 +13,8 @@
 - Analyze data
 
 ### By end
-
+- Am still unable to center text labels. I did put the svgs all into one div but none of the vertical align methods/functions seem to work for moving circles with wrapped text
+- Cleaned new 12 cluster data with 30 PCs and put it into bubble chart... I think we need to examine and discuss this one more. It looks really weird. There are lots of clusters with just one diagnosis in each.
 
 ## Mon 7/17
 ### Goals
