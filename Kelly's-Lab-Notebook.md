@@ -1,4 +1,4 @@
-## Mon 7/17
+## Tue 7/18
 ### Goals
 - Vertically center text labels
 - Split text by slashes and hyphens so words wrap more cleanly
