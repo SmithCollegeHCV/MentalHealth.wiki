@@ -2,7 +2,8 @@
 ### Accomplished  
 * Learn about matrix multiplication and how to implement it in R.  
 * Find cluster centroids' positions in the original data space (multiplying by the inverse of the rotation matrix).  
-* Get the most impactful dimensions (phrases) for each centroid (and therefore cluster) by plugging in and tweaking the function that Jordan outlined for me. (Thank you!)
+* Get the most impactful dimensions (phrases) for each centroid (and therefore cluster) by plugging in and tweaking the function that Jordan outlined for me. (Thank you!)  
+* Compare phrases with the diagnoses in the clusters they help determine, and come to the conclusion that our program is running correctly, giving us some nice, interpretable results. Yay!
 
 ## Monday 07/17/17  
 ### Accomplished  
