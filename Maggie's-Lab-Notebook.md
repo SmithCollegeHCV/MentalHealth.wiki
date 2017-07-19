@@ -1,3 +1,12 @@
+## Wednesday 07/19/17  
+### Accomplished  
+* Resolve confusion during a morning spent in damage control mode after most parts of our clustering and visualization process seemed to break down. Find the one line of code making it all go awry, fix it, and verify that all's back to normal. Remember how great it feels when everything runs correctly.  
+* Team-code a little python program with Kelly to find how many of what chapters appear in which cluster. (And it all started with sticky notes!) Puzzle over how to use this information to quantitatively compare clusters with chapters.  
+* Export, format, and save a document with the ten most important phrases for each cluster for further analysis.
+### To Do  
+* Make a stacked bar chart where x axis is chapter and color of bar is cluster (k=20) by both raw count and percentage to show purity (or lack thereof) in clusters and more easily compare how the chapters break down.  
+* Make a graph like our elbow chart that shows percentage of pure (one-chapter) clusters as k increases.
+
 ## Tuesday 07/18/17  
 ### Accomplished  
 * Learn about matrix multiplication and how to implement it in R.  
