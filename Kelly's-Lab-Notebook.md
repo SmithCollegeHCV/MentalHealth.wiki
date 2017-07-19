@@ -1,10 +1,26 @@
+## Thu 7/20
+### Goals
+- Make clusters more separate
+- Change number of clusters, visualize, and analyze
+
+### By end
+- 
+
 ## Wed 7/19
 ### Goals
 - Vertically center text labels
 - Analyze new 12 cluster data with 30 PCs
 
 ### By end
-- 
+- Continued researching how to vertically center text labels. This is going on the backburner for now
+- Fixed bug in R Markdown clustering/PC code that caused diagnoses to cluster illogically
+- Cleaned and bubble-charted different numbers of clusters with different numbers of PCs to make sure R Markdown code was working properly again
+- Cleaned 20 cluster data with 30 PCs and put it into the bubble chart
+- Pair programmed a Python program with Maggie to find in each cluster the different chapters and the most common chapters
+- Brainstormed some questions we have about the most common chapters data
+- Discussed findings with Jordan
+- Made bubble color based on chapter, rather than cluster number
+- Started researching how to make distinctions between bubble clusters more prominent
 
 ## Tue 7/18
 ### Goals
