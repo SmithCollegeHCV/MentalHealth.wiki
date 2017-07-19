@@ -1,3 +1,9 @@
+## Tuesday 07/18/17  
+### Accomplished  
+* Learn about matrix multiplication and how to implement it in R.  
+* Find cluster centroids' positions in the original data space (multiplying by the inverse of the rotation matrix).  
+* Get the most impactful dimensions (phrases) for each centroid (and therefore cluster) by plugging in and tweaking the function that Jordan outlined for me. (Thank you!)
+
 ## Monday 07/17/17  
 ### Accomplished  
 * Redirect R fiddling from trying to find a row max for each diagnosis to trying to assess each cluster based on its centroid and converting back from PC-space.  
