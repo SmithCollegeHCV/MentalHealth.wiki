@@ -1,10 +1,18 @@
+## Thursday 07/20/17  
+### Accomplished  
+* Build bar charts using Tableau (as mentioned in yesterday's "To Do" list) showing the chapter components of each cluster. Note the jumbled effect, how so few clusters consist of purely one chapter.  
+* Run clustering on a variety of k values as Kelly studies the Average Silhouette Width method, up to k = 47, without ever reaching a semblance of cluster purity. Each time keep examining the effects on cluster patterns.  
+* Try deleting phrases like "unspecified" and "other specified" from the data before clustering. See how those two distinct clusters are broken up, but still hang around each other.  
+* Note how, even when unspecified and other specified are accounted for, few chapters are represented in only one cluster.  
+* Start to look through suggested outlines and examples of SURF abstracts. Begin thinking about how to outline a summary of the summer's work.  
+  
 ## Wednesday 07/19/17  
 ### Accomplished  
 * Resolve confusion during a morning spent in damage control mode after most parts of our clustering and visualization process seemed to break down. Find the one line of code making it all go awry, fix it, and verify that all's back to normal. Remember how great it feels when everything runs correctly.  
 * Team-code a little python program with Kelly to find how many of what chapters appear in which cluster. (And it all started with sticky notes!) Puzzle over how to use this information to quantitatively compare clusters with chapters.  
 * Export, format, and save a document with the ten most important phrases for each cluster for further analysis.
 ### To Do  
-* Make a stacked bar chart where x axis is chapter and color of bar is cluster (k=20) by both raw count and percentage to show purity (or lack thereof) in clusters and more easily compare how the chapters break down.  
+* Make a stacked bar chart where x axis is cluster (k=20) and color of bar is chapter by both raw count and percentage to show purity (or lack thereof) in clusters and more easily compare how the chapters break down.  
 * Make a graph like our elbow chart that shows percentage of pure (one-chapter) clusters as k increases.
 
 ## Tuesday 07/18/17  
@@ -24,7 +32,7 @@
 
 ## Friday 07/14/17  
 ### Accomplished  
-
+(I forgot to document this day. I know I did a lot of reading up on the web, but I can't recall much else... oops.) - 07/20/17
 
 ## Thursday 07/13/17  
 ### Accomplished  
@@ -225,7 +233,7 @@ It was an interesting read in light of the work we've been doing. It's good to b
 
 ## Wednesday 05/31/17
 ### Accomplished
-* Muddle through about 100 of the first entries in "DSM Symptoms" table
+* Muddle through about 100 of the first entries in "DSM Symptoms" table.  
 * Work on distinguishing "specifiers" until project decision to disregard any specifiers without their own codes  
   
 ## Tuesday 05/30/17
