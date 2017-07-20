@@ -1,10 +1,27 @@
+## Fri 7/21
+### Goals
+- Display keywords in bubble charts
+- Calculate min number of clusters needed to achieve a purity of 1
+- Tie up loose ends
+- Hangar send-off
+
+### By end
+- 
+
 ## Thu 7/20
 ### Goals
 - Make clusters more separate
 - Change number of clusters, visualize, and analyze
 
 ### By end
-- 
+- Increased padding between clusters
+- Changed color scheme to reduce similar colors
+- Calculated optimal value of k through average silhouette width (ASW). I thought it might also come with an inborn purity value too, but it didn't
+- Looked up various options for calculating purity. Haven't implemented any yet
+- Created bubble charts for 33 and 47 clusters. Also for 20 clusters, removing "unspecified" and "other specified" as potential keywords
+- Talked with Jordan about bubble and bar charts
+- Added tooltip to display cluster number on mouseover
+- Added box (eventually to display cluster keywords on mouseover)
 
 ## Wed 7/19
 ### Goals
