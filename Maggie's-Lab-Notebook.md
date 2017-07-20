@@ -38,7 +38,7 @@
 ### Accomplished  
 * Twisting and shuffling the datasets around to a format where each code has all tf-idf values, an index, and its assigned cluster. Much trial and error.  
 * A bunch of sparring with R that seems really puzzling in the moment, but then seems silly in retrospect as soon as I figure out what was wrong.  
-* Work with Ji Young and Yue on calibrating and testing the eye tracker. Play catch with a brownie.  
+* Work with Ji Young and Yue on calibrating and testing the eye tracker. Play catch with a brownie (for science).  
 ### To Do  
 * Find max tf-idf contributions for each diagnosis, and the scores' corresponding phrases. Determine how we want to find each cluster's primary contributing phrases.
 
