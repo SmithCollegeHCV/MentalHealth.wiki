@@ -1,3 +1,10 @@
+## Friday 07/21/17  
+### Accomplished  
+* Continue exploring purity metrics and work on coming up with a function that will cluster repeatedly and graph how purity improves as k increases.  
+* Edit the code that creates the csv that I send to Kelly for the bubble chart, adding the chapter info into the data so she doesn't have to run it through another program.  
+* Continue analysis now that we have a visual that includes not only chapter and names of diagnoses, but also hoverable cluster number and top ten determining word chunks for those clusters.  
+* Discuss with Jordan and Kelly all possible future steps with this project in terms of . Hopefully I can continue to contribute in the fall!
+
 ## Thursday 07/20/17  
 ### Accomplished  
 * Build bar charts using Tableau (as mentioned in yesterday's "To Do" list) showing the chapter components of each cluster. Note the jumbled effect, how so few clusters consist of purely one chapter.  
