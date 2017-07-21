@@ -6,7 +6,10 @@
 - Hangar send-off
 
 ### By end
-- 
+- Cleaned keywords data so it could be read by d3.csv.parse()
+- Displayed keywords and cluster number in box in bubble chart upon mouseover
+- Talked to Jordan about future directions for project and next year
+- Reached out to Lucy about co-writing SURF report
 
 ## Thu 7/20
 ### Goals
