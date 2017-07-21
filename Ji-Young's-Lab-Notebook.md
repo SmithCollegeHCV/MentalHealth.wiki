@@ -1,6 +1,25 @@
+## 07/21 
+- [x] Finished inputing all of the questions on the interface when clicked 
+- [x] Thought about how to ask the types of severities for `adl` (needs support, needs some support, or does not need support)
+- Need to have the interface show up how many diagnoses out of the total number of diagnoses have been selected when a certain checkbox or radio button has been selected
+
+## 07/20
+- [x] Finished writing questions to put on the interface for clinicians to answer
+- [x] Started to make certain questions show up when a certain category is clicked using jquery
+
+## 07/19
+- [x] Continued writing questions to put on the interface for clinicians to answer
+
+## 07/18
+- [x] Finished creating subcategories
+- [x] Started writing questions to put on the interface for clinicians to answer
+
+## 07/17
+- [x] Continued working on creating subcategories 
+
 ## 07/14
 - [x] Divided up the different categories and put evidence and symptoms of each together. 
-- [x] Started creating subcategories (done with attachment and cogdev) -- there were a few weird ones
+- [x] Started creating subcategories (done with `attachment` and `cogdev`) -- there were a few weird ones
 
 ## 07/13
 - [x] Used JQuery to make the onclick work (If you click on the domain, the website will show you the list of categories in that domain)
