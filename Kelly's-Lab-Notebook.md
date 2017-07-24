@@ -6,7 +6,8 @@
 - Respond to Lucy
 
 ### By end
-- 
+- With Lucy, started writing SURF abstract
+- Pushed many of the PCA and bubble chart code to Github
 
 ## Fri 7/21
 ### Goals
