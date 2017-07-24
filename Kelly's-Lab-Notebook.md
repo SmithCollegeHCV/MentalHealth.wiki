@@ -1,3 +1,13 @@
+## Mon 7/24
+### Goals
+- Add keywords and cluster number functionality to 12 clusters/30PCs bubble chart
+- Calculate min number of clusters needed to achieve a purity of 1
+- Figure out if Yue and Ji Young are writing the final report with us
+- Respond to Lucy
+
+### By end
+- 
+
 ## Fri 7/21
 ### Goals
 - Display keywords in bubble charts
