@@ -1,3 +1,9 @@
+## Wed 7/26
+### By end
+- Cleaned 12 clusters keyword data
+- 12 clusters bubble chart now displays keywords
+- Uploaded bubble chart and keyword data for 12 clusters to Github
+
 ## Mon 7/24
 ### Goals
 - Add keywords and cluster number functionality to 12 clusters/30PCs bubble chart
@@ -7,7 +13,7 @@
 
 ### By end
 - With Lucy, started writing SURF abstract
-- Pushed much of the PCA and bubble chart code and data to Github
+- Uploaded much of the PCA and bubble chart code and data to Github
 
 ## Fri 7/21
 ### Goals
