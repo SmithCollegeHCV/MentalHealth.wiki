@@ -1,3 +1,8 @@
+## Thu 7/27
+### By end
+- Looked over and edited VIS paper again
+- Cut VIS video down to 25 seconds
+
 ## Wed 7/26
 ### By end
 - Cleaned 12 clusters keyword data
