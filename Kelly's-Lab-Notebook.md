@@ -1,7 +1,19 @@
+## Fri 7/28
+### Goals
+- Make video ending smoother
+- Make scale drawing slower
+
+### By end
+- 
+
 ## Thu 7/27
+### Goal
+- Figure out what's going on with the URTC submission (for mental health project text-mining)
+
 ### By end
 - Looked over and edited VIS paper again
 - Cut VIS video down to 25 seconds
+- Decided with Lucy and Maggie to submit either a poster or a lightning talk to the MIT URTC
 
 ## Wed 7/26
 ### By end
