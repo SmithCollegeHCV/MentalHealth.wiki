@@ -4,7 +4,11 @@
 - Make scale drawing slower
 
 ### By end
-- 
+- Put a bit more empty space at the end and slowed down voice-over so it sounds a little less abrupt
+- Slowed down animation and voice-over
+- Re-recorded first sentence to cut some words
+- Uploaded latest version to unlisted link on YouTube
+- Couldn't figure out how to locate the iMovie file to send...
 
 ## Thu 7/27
 ### Goal
