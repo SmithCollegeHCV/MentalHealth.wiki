@@ -5,7 +5,10 @@
 - Finish methods and results section of SURF/URTC abstract/paper
 
 ### By end
-- 
+- It seemed like not much had been done on the mental health project
+- Found a few VIS poster layout examples
+- Finished, edited and formatted SURF abstract
+- Started working on another version of the abstract for submission to the URTC
 
 ## Fri 7/28
 ### Goals
