@@ -1,3 +1,12 @@
+## Mon 8/14
+### Goals
+- Figure out what's been done since I last checked in at the end of July
+- Figure out VIS poster requirements
+- Finish methods and results section of SURF/URTC abstract/paper
+
+### By end
+- 
+
 ## Fri 7/28
 ### Goals
 - Make video ending smoother
