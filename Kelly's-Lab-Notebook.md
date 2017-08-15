@@ -1,3 +1,11 @@
+## Tue 8/15
+### Goals
+- Edit SURF abstract for submission to URTC
+- Plan VIS poster
+
+### By end
+-
+
 ## Mon 8/14
 ### Goals
 - Figure out what's been done since I last checked in at the end of July
