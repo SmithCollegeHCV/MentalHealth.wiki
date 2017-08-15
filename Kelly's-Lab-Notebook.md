@@ -1,10 +1,18 @@
+## Wed 8/16
+### Goals
+- Finish drafting VIS poster
+
+### By end
+- 
+
 ## Tue 8/15
 ### Goals
 - Edit SURF abstract for submission to URTC
 - Plan VIS poster
 
 ### By end
--
+- Added additional details to abstract for conference submission
+- Sketched out VIS poster, started trying to lay it out in Google Slides
 
 ## Mon 8/14
 ### Goals
