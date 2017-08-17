@@ -3,7 +3,7 @@
 - Finish drafting VIS poster
 
 ### By end
-- 
+- Finished VIS poster
 
 ## Tue 8/15
 ### Goals
