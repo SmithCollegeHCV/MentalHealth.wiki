@@ -1,5 +1,14 @@
 ## Wed 8/16
 ### Goals
+- Add lab logo to VIS poster
+- Edit URTC submission
+- Additional data analysis on clusters?
+
+### By end
+- 
+
+## Wed 8/16
+### Goals
 - Finish drafting VIS poster
 
 ### By end
