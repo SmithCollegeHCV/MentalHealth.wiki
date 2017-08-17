@@ -1,11 +1,21 @@
-## Wed 8/16
+## Fri 8/18
+### Goals
+- Double-check to make sure yesterday's discovery wasn't a sleep-deprivation enabled mistake, then share with everyone else working on project
+- 
+
+### By end
+- 
+
+## Thu 8/17
 ### Goals
 - Add lab logo to VIS poster
 - Edit URTC submission
 - Additional data analysis on clusters?
 
 ### By end
-- 
+- Added lab logo to VIS poster
+- Edited both versions of abstract
+- Looked at some of the odd-diagnoses-out in the almost pure clusters. In some of the diagnoses, the keywords appear after "not"...as in, the behaviors exhibited are "not in response to" keyword
 
 ## Wed 8/16
 ### Goals
