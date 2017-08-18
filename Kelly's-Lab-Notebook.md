@@ -1,10 +1,13 @@
 ## Fri 8/18
 ### Goals
-- Double-check to make sure yesterday's discovery wasn't a sleep-deprivation enabled mistake, then share with everyone else working on project
-- 
+- Double-check to make sure yesterday's discovery wasn't a sleep-deprivation enabled mistake, then share with everyone else on project
+- ???
 
 ### By end
-- 
+- Wrote up yesterday's findings
+- Looked into more mixed-chapter clusters. Note: look into cluster 12 in the 20 cluster version. 
+- Added more info to abstracts and cleaned them up a bit
+- Started looking into cluster purity again
 
 ## Thu 8/17
 ### Goals
