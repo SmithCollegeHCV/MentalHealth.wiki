@@ -1,3 +1,6 @@
+## 09/24/17 ##
+* Looked at differences between Inverse Document Frequency (IDF), Residual Inverse Document Frequency (RIDF), Latent Semantic Indexing (LSI) and multi-words.
+
 ## 09/23/17 ##
 * Familiarized myself with the repository including code and documentation.
 * Skimmed four papers for possible direction for the text mining component of the project:
