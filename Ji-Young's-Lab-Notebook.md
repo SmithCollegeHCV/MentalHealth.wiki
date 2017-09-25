@@ -1,3 +1,8 @@
+## After meeting
+- Start by making something appear on the right side of the screen when a button is clicked 
+- Not updating with every click, but make a button that would show the diagnoses until now
+- A checkbox next to the categories to show the categories already answered
+
 ## How to run the interface
 * Make sure mysql is installed. (https://dev.mysql.com/downloads/installer/)
 1. Install flask if not installed (`pip install flask`)
