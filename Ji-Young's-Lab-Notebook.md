@@ -1,6 +1,7 @@
 ## How to run the interface
-1. Install flask if not installed
-2. Install flask_mysqldb if not installed
+* Make sure mysql is installed. (https://dev.mysql.com/downloads/installer/)
+1. Install flask if not installed (pip install flask)
+2. Install flask_mysqldb if not installed (pip install flask_mysqldb)
 3. Navigate to the directory that has the FlaskApp folder (cd ...)
 4. Run the main file `MentalHealth.py` by typing `python MentalHealth.py` on Terminal
 5. Once the Terminal says "Running on http://127.0.0.1:5000/," go to a browser (Chrome) and type in "localhost:5000/interface"
