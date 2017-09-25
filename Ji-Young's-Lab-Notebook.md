@@ -1,3 +1,21 @@
+## How to run the interface
+1. Install flask if not installed
+2. Install flask_mysqldb if not installed
+3. Navigate to the directory that has the FlaskApp folder (cd ...)
+4. Run the main file `MentalHealth.py` by typing `python MentalHealth.py` on Terminal
+5. Once the Terminal says "Running on http://127.0.0.1:5000/," go to a browser (Chrome) and type in "localhost:5000/interface"
+
+## Features that still need to be updated
+- [ ] Narrowed down diagnoses
+- [ ] Diagnoses that gets updated as we answer any questions
+- [ ] Calculating the percentage (or how much the checked symptoms overlap with the real symptoms of the diagnosis)
+- [ ] How to show multiple possible diagnoses (scroll/arrow)
+
+## Remaining questions
+- If we are using both symptoms and evidences, what to do with number of evidence required and qualifiers?
+- How to exactly update by the answered questions
+- Where to begin with the visualization part of the interface
+ 
 ## 07/21 
 - [x] Finished inputing all of the questions on the interface when clicked 
 - [x] Thought about how to ask the types of severities for `adl` (needs support, needs some support, or does not need support)
