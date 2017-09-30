@@ -1,3 +1,7 @@
+## 09/30/17 ##
+* Fixed mysql and Python installation issues to run the flask app locally. 
+* Started looking into BeautifulSoup for the parser. 
+
 ## 09/24/17 ##
 * Looked at differences between Inverse Document Frequency (IDF), Residual Inverse Document Frequency (RIDF), Latent Semantic Indexing (LSI) and multi-words.
 
