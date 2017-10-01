@@ -1,3 +1,6 @@
+## 10/01/17 ##
+* Pushed the more generic BeautifulSoup parser and also uploaded the text file with Culture Related Diagnostic Issues text.
+
 ## 09/30/17 ##
 * Fixed mysql and Python installation issues to run the flask app locally. 
 * Started looking into BeautifulSoup for the parser. 
