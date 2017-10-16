@@ -1,3 +1,18 @@
+## Deliverable #1 ##
+Algorithms:
+* First part:
+1. Term frequency-inverse document frequency method (TF-IDF) and then K-means clustering. TF-IDF is a normalization technique to decide the importance of a word relative to its occurrences in the corpus. K-means clustering uses Euclidean distances to decide which documents are closest to each other and calculates centroids.
+
+2. To evaluate: take the average similarity of data points in each cluster
+
+3. Iterate over different values of k to reach the optimum number of clusters
+
+* Second part:
+1. Re-create the TF-IDF matrix keeping the semantic structure intact.
+
+2. Re-run clustering and compare results against the first part.
+
+
 ## 10/01/17 ##
 * Pushed the more generic BeautifulSoup parser and also uploaded the text file with Culture Related Diagnostic Issues text.
 
