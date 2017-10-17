@@ -1,3 +1,7 @@
+## 10/16
+- [x] Added checkboxes next to categories; will be checked when all the questions belonging to that category are answered; unchecked if otherwise
+
+
 ## After meeting
 - Start by making something appear on the right side of the screen when a button is clicked 
 - Not updating with every click, but make a button that would show the diagnoses until now
