@@ -1,6 +1,11 @@
 ## 10/16
 - [x] Added checkboxes next to categories; will be checked when all the questions belonging to that category are answered; unchecked if otherwise
 
+Need to:
+- add a submit button 
+- when button is clicked, start by printing sth
+- then try to make print query with button click
+
 
 ## After meeting
 - Start by making something appear on the right side of the screen when a button is clicked 
