@@ -1,3 +1,8 @@
+## 10/29/17 ##
+* Finished implementing K-means clustering which also looks for top most words in each chapter for culture related diagnostic issues
+* Haven't pushed it yet because I still need to look into finding the optimum number of clusters.
+* Also worked on the parser on the side to get the associated disorder subcategory for patterns. 
+
 ## Deliverable #1 ##
 Algorithms:
 * First part:
