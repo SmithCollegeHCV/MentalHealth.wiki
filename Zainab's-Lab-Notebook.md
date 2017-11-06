@@ -1,3 +1,7 @@
+## 11/06/17 ##
+* Finished implementing bigram collocations to get the pairs of most frequently occurring words in each chapter.
+* Pushed all code so far to git. 
+
 ## 10/29/17 ##
 * Finished implementing K-means clustering which also looks for top most words in each chapter for culture related diagnostic issues
 * Haven't pushed it yet because I still need to look into finding the optimum number of clusters.
