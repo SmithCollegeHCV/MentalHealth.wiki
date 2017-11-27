@@ -1,3 +1,11 @@
+## 11/26/07 ##
+* Worked on passive voice recognition and pushed code to Github.
+* Started using Spacy which is another NLTK library.
+
+## 11/19/07 ##
+* Made the co-occurence matrix for bigrams. Thinking of ways to explore interesting patterns in it. 
+* Working on saving the matrix to a dataframe.
+
 ## 11/06/17 ##
 * Finished implementing bigram collocations to get the pairs of most frequently occurring words in each chapter.
 * Pushed all code so far to git. 
