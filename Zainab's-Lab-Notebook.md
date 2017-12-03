@@ -1,3 +1,7 @@
+## 12/2/07 ##
+* Modified the scraper so that it gets the name of the diagnosis. 
+* Pulled everything together in a .csv that has the following columns: the chapter, the diagnosis name, the assigned cluster, top words associated with that cluster, subjects in that diagnosis.
+
 ## 11/26/07 ##
 * Worked on passive voice recognition and pushed code to Github.
 * Started using Spacy which is another NLTK library.
