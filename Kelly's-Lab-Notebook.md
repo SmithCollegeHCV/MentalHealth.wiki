@@ -1,3 +1,16 @@
+## Late November - December
+- Turned ICD bluebook pdf into HTML file
+
+### Goals
+- Scrape ICD html file
+- Clean data
+
+## September - early November
+- Worked on posters for VIS conference and MIT URTC
+- Wrote and practiced URTC pitch
+- Presented at URTC
+- Preliminary ICD background research
+
 ## Fri 8/18
 ### Goals
 - Double-check to make sure yesterday's discovery wasn't a sleep-deprivation enabled mistake, then share with everyone else on project
